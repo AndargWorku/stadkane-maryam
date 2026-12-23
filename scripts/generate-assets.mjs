@@ -95,11 +95,20 @@ function hill(y, color, { w = 800, h = 600, amp = 1, opacity = 1 } = {}) {
 
 function cross(cx, cy, s, color = P.g400) {
   return `<g transform="translate(${cx} ${cy}) scale(${s})">
-    <rect x="-3.6" y="-34" width="7.2" height="52" rx="3.6" fill="${color}"/>
-    <rect x="-15" y="-16" width="30" height="7.2" rx="3.6" fill="${color}"/>
-    <circle cx="0" cy="-35" r="4.2" fill="${color}"/>
-    <circle cx="-15" cy="-12.4" r="3.6" fill="${color}"/>
-    <circle cx="15" cy="-12.4" r="3.6" fill="${color}"/>
+    <g fill="${color}">
+      <rect x="-3.4" y="-30" width="6.8" height="52" rx="1.4"/>
+      <rect x="-16" y="-14.2" width="32" height="6.8" rx="1.4"/>
+      <path d="M0 -40 L7 -32 L0 -25 L-7 -32 Z"/>
+      <path d="M-25 -10.8 L-17 -18 L-9 -10.8 L-17 -3.6 Z"/>
+      <path d="M25 -10.8 L17 -18 L9 -10.8 L17 -3.6 Z"/>
+      <path d="M0 30 L7 23 L0 16 L-7 23 Z"/>
+    </g>
+    <g fill="none" stroke="${color}" stroke-width="1.8" stroke-linejoin="round" opacity="0.9">
+      <path d="M0 -21 L4.8 -16.6 L0 -12.2 L-4.8 -16.6 Z"/>
+      <path d="M0 3 L4.8 7.4 L0 11.8 L-4.8 7.4 Z"/>
+      <path d="M-9.5 -10.8 H-5.5 M9.5 -10.8 H5.5"/>
+      <path d="M0 -29 V-34 M0 28 V32"/>
+    </g>
   </g>`
 }
 
@@ -112,32 +121,38 @@ function church(cx, baseY, s, opts = {}) {
   const crossColor = opts.crossColor || P.g400
   const lineColor = opts.lineColor || P.c400
   let g = ''
-  g += `<ellipse cx="0" cy="3" rx="96" ry="10" fill="${P.e900}" opacity="0.16"/>`
-  g += `<rect x="-78" y="-7" width="156" height="9" rx="2" fill="${wallShade}"/>`
-  g += `<rect x="-69" y="-13" width="138" height="7" rx="2" fill="${wall}"/>`
-  g += `<rect x="-62" y="-82" width="124" height="70" rx="3" fill="${wall}"/>`
-  g += `<rect x="30" y="-82" width="32" height="70" rx="3" fill="${wallShade}" opacity="0.5"/>`
-  for (let y = -70; y < -14; y += 12) {
-    g += `<line x1="-60" y1="${y}" x2="60" y2="${y}" stroke="${lineColor}" stroke-width="1.2" opacity="0.55"/>`
-  }
-  g += `<path d="M-15 0 V-34 A15 15 0 0 1 15 -34 V0 Z" fill="${door}"/>`
-  g += `<path d="M-10 0 V-33 A10 10 0 0 1 10 -33 V0 Z" fill="none" stroke="${trim}" stroke-width="2" opacity="0.8"/>`
-  g += `<line x1="0" y1="-43" x2="0" y2="0" stroke="${trim}" stroke-width="1.6" opacity="0.65"/>`
+  g += `<ellipse cx="0" cy="4" rx="102" ry="11" fill="${P.e900}" opacity="0.16"/>`
+  g += `<rect x="-88" y="-8" width="176" height="9" rx="3" fill="${wallShade}"/>`
+  g += `<rect x="-76" y="-14" width="152" height="6" rx="2.5" fill="${wall}"/>`
+  g += `<path d="M-60 -14 V-84 Q-60 -96 -48 -96 H48 Q60 -96 60 -84 V-14 Z" fill="${wall}"/>`
+  g += `<path d="M12 -96 H48 Q60 -96 60 -84 V-14 H12 Z" fill="${wallShade}" opacity="0.42"/>`
+  g += `<line x1="-60" y1="-82" x2="60" y2="-82" stroke="${lineColor}" stroke-width="1.4" opacity="0.6"/>`
+  g += `<rect x="-60" y="-90" width="120" height="6" fill="${trim}"/>`
+  g += `<rect x="-60" y="-19" width="120" height="4" fill="${trim}" opacity="0.5"/>`
   for (const x of [-40, 40]) {
-    g += `<path d="M${x - 8} -36 V-52 A8 8 0 0 1 ${x + 8} -52 V-36 Z" fill="${P.b700}" opacity="0.92"/>`
-    g += `<path d="M${x - 8} -36 V-52 A8 8 0 0 1 ${x + 8} -52 V-36 Z" fill="none" stroke="${trim}" stroke-width="2"/>`
+    g += `<path d="M${x - 7} -34 V-58 A7 7 0 0 1 ${x + 7} -58 V-34 Z" fill="${P.b700}" opacity="0.92"/>`
+    g += `<path d="M${x - 7} -34 V-58 A7 7 0 0 1 ${x + 7} -58 V-34 Z" fill="none" stroke="${trim}" stroke-width="2"/>`
+    g += `<line x1="${x}" y1="-64" x2="${x}" y2="-42" stroke="${trim}" stroke-width="1.3" opacity="0.75"/>`
+    g += `<line x1="${x - 5}" y1="-52" x2="${x + 5}" y2="-52" stroke="${trim}" stroke-width="1.3" opacity="0.75"/>`
   }
-  g += `<rect x="-66" y="-86" width="132" height="7" rx="2" fill="${trim}"/>`
-  g += `<rect x="-42" y="-110" width="84" height="26" fill="${wallShade}"/>`
-  for (const x of [-28, -10, 10, 28]) {
-    g += `<path d="M${x - 5} -91 V-102 A5 5 0 0 1 ${x + 5} -102 V-91 Z" fill="${P.b800}" opacity="0.9"/>`
+  g += `<path d="M-15 0 V-40 A15 15 0 0 1 15 -40 V0 Z" fill="${door}"/>`
+  g += `<path d="M-15 0 V-40 A15 15 0 0 1 15 -40 V0 Z" fill="none" stroke="${trim}" stroke-width="2.4"/>`
+  g += `<line x1="0" y1="-54" x2="0" y2="0" stroke="${trim}" stroke-width="1.8" opacity="0.7"/>`
+  g += `<line x1="-15" y1="-40" x2="15" y2="-40" stroke="${trim}" stroke-width="2" opacity="0.8"/>`
+  g += `<path d="M-9 0 V-30 A4 4 0 0 1 -1 -30 V0 Z" fill="none" stroke="${trim}" stroke-width="1.2" opacity="0.55"/>`
+  g += `<path d="M1 0 V-30 A4 4 0 0 1 9 -30 V0 Z" fill="none" stroke="${trim}" stroke-width="1.2" opacity="0.55"/>`
+  g += cross(-5.5, -24, 0.28, trim)
+  g += cross(5.5, -24, 0.28, trim)
+  for (const x of [-32, -16, 0, 16, 32]) {
+    g += `<path d="M${x} -87 l2.4 2.4 l-2.4 2.4 l-2.4 -2.4z" fill="${P.b900}" opacity="0.65"/>`
   }
-  g += `<rect x="-46" y="-112" width="92" height="6" rx="2" fill="${trim}"/>`
-  g += `<path d="M-60 -112 L0 -166 L60 -112 Z" fill="${roof}"/>`
-  g += `<path d="M-44 -120 L0 -158 L44 -120" fill="none" stroke="${P.g600}" stroke-width="3" opacity="0.6"/>`
-  g += `<path d="M-28 -129 L0 -150 L28 -129" fill="none" stroke="${P.g600}" stroke-width="2.2" opacity="0.45"/>`
-  g += `<line x1="0" y1="-166" x2="0" y2="-178" stroke="${P.g500}" stroke-width="4"/>`
-  g += cross(0, -192, 0.72, crossColor)
+  g += `<rect x="-74" y="-98" width="148" height="7" rx="3" fill="${trim}"/>`
+  g += `<path d="M-68 -98 L-5 -172 Q0 -181 5 -172 L68 -98 Z" fill="${roof}"/>`
+  g += `<path d="M5 -172 L68 -98 H18 Z" fill="${P.b900}" opacity="0.12"/>`
+  g += `<path d="M0 -174 Q-12 -136 -48 -100 M0 -174 Q-6 -136 -24 -100 M0 -174 V-100 M0 -174 Q6 -136 24 -100 M0 -174 Q12 -136 48 -100" fill="none" stroke="${P.g600}" stroke-width="2.2" opacity="0.5"/>`
+  g += `<path d="M-62 -114 H62" stroke="${trim}" stroke-width="4" opacity="0.65"/>`
+  g += `<line x1="0" y1="-176" x2="0" y2="-188" stroke="${P.g500}" stroke-width="4"/>`
+  g += cross(0, -200, 0.72, crossColor)
   return `<g transform="translate(${cx} ${baseY}) scale(${s})">${g}</g>`
 }
 
@@ -229,7 +244,7 @@ function mChalice(cx, cy, s) {
     <rect x="-5" y="16" width="10" height="36" fill="${P.g500}"/>
     <ellipse cx="0" cy="27" rx="13" ry="6" fill="${P.g400}"/>
     <path d="M-32 60 Q0 46 32 60 L36 68 H-36 Z" fill="url(#roofGold)" stroke="${P.g600}" stroke-width="2"/>
-    <path d="M-18 -6 L0 10 L18 -6" fill="none" stroke="${P.c100}" stroke-width="2.4" opacity="0.7"/>
+    ${cross(0, -8, 0.34, P.g300)}
   </g>${cross(cx, cy - 88 * s, 0.7 * s, P.g400)}`
 }
 
@@ -246,16 +261,20 @@ function mMary(cx, cy, s, opts = {}) {
     <path d="M-58 82 Q-62 8 -38 -38 Q-20 -68 0 -72 Q20 -68 38 -38 Q62 8 58 82 Z" fill="${veil}"/>
     <path d="M-44 78 Q-46 14 -26 -28 Q-13 -48 0 -52 Q13 -48 26 -28 Q46 14 44 78 Z" fill="${veil2}"/>
     <path d="M-22 -32 Q0 -62 22 -32" fill="none" stroke="${P.g400}" stroke-width="3.4" stroke-linecap="round"/>
-    <ellipse cx="0" cy="-8" rx="16" ry="21" fill="${P.skin}"/>
-    <path d="M-17 -18 Q0 -38 17 -18 Q8 -29 0 -29 Q-8 -29 -17 -18 Z" fill="${veil}"/>
-    <path d="M-8 -8 q3 -2.6 6 0 M2 -8 q3 -2.6 6 0" fill="none" stroke="${P.e700}" stroke-width="1.5" stroke-linecap="round" opacity="0.75" transform="translate(0 2)"/>
-    <path d="M-3 2 q3 2 6 0" fill="none" stroke="${P.b500}" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+    <ellipse cx="0" cy="-18" rx="15" ry="19" fill="${P.skin}"/>
+    <path d="M-16 -28 Q0 -45 16 -28 Q8 -37 0 -37 Q-8 -37 -16 -28 Z" fill="${veil}"/>
+    <path d="M-8 -20 q3 -2.6 6 0 M2 -20 q3 -2.6 6 0" fill="none" stroke="${P.e700}" stroke-width="1.5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M-3 -9 q3 2 6 0" fill="none" stroke="${P.b500}" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
     ${dots}
-    <circle cx="2" cy="8" r="21" fill="url(#glow)" opacity="0.9"/>
-    <circle cx="2" cy="8" r="14" fill="none" stroke="${P.g400}" stroke-width="2.2"/>
-    <path d="M-18 64 Q-16 28 2 24 Q20 28 22 64 Z" fill="${P.c50}" stroke="${P.g400}" stroke-width="2.2"/>
-    <circle cx="2" cy="16" r="9" fill="${P.skin}"/>
-    <path d="M-6 14 q8 -8 16 0" fill="none" stroke="${P.g500}" stroke-width="1.6" stroke-linecap="round"/>
+    ${cross(-34, 18, 0.32, P.g300)}
+    ${cross(34, 18, 0.32, P.g300)}
+    <circle cx="2" cy="24" r="22" fill="url(#glow)" opacity="0.9"/>
+    <circle cx="2" cy="24" r="13.5" fill="none" stroke="${P.g400}" stroke-width="2.2"/>
+    <path d="M-4 18 L8 30 M8 18 L-4 30" stroke="${P.g400}" stroke-width="1.6" opacity="0.75"/>
+    <path d="M-17 70 Q-14 40 2 36 Q18 40 21 70 Z" fill="${P.c50}" stroke="${P.g400}" stroke-width="2.2"/>
+    <path d="M-10 57 H14 M2 45 V66" stroke="${P.g400}" stroke-width="1.8" opacity="0.75"/>
+    <circle cx="2" cy="27" r="8" fill="${P.skin}"/>
+    <path d="M-5 24 q7 -6 14 0" fill="none" stroke="${P.g500}" stroke-width="1.6" stroke-linecap="round"/>
   </g>`
 }
 
@@ -466,11 +485,12 @@ function mCenser(cx, cy, s) {
   return `<g transform="translate(${cx} ${cy}) scale(${s})">
     <circle cx="0" cy="8" r="108" fill="url(#glow)" opacity="0.75"/>
     <line x1="0" y1="-126" x2="0" y2="-78" stroke="${P.g500}" stroke-width="4"/>
-    <circle cx="0" cy="-132" r="8" fill="none" stroke="${P.g400}" stroke-width="4"/>
+    ${cross(0, -132, 0.42, P.g300)}
     <path d="M-40 -44 Q0 -72 40 -44 Q38 -22 0 -18 Q-38 -22 -40 -44 Z" fill="url(#roofGold)" stroke="${P.g600}" stroke-width="2.6"/>
     <path d="M-52 10 Q-48 -22 0 -26 Q48 -22 52 10 Q52 46 0 58 Q-52 46 -52 10 Z" fill="url(#roofGold)" stroke="${P.g600}" stroke-width="2.6"/>
     <path d="M-52 10 H52" stroke="${P.g700}" stroke-width="3" opacity="0.7"/>
     <circle cx="0" cy="16" r="9" fill="${P.b700}"/>
+    ${cross(0, 16, 0.26, P.g300)}
     ${smoke}
   </g>`
 }
@@ -774,12 +794,20 @@ images['images/gallery/grounds-2.svg'] = svgDoc({
     ${sun(180, 170, 60, { color: P.g300, rays: 14, opacity: 0.45 })}
     ${hill(420, '#c9b18a', { amp: 0.8 })}
     ${hill(480, '#b39271', { amp: 0.85 })}
-    <g transform="translate(560 500) scale(1)">
-      <rect x="-26" y="-120" width="52" height="120" rx="3" fill="${P.c200}" stroke="${P.g500}" stroke-width="3"/>
-      <rect x="-32" y="-128" width="64" height="12" rx="3" fill="${P.g500}"/>
-      <path d="M-20 -96 V-70 A10 10 0 0 1 0 -70 V-96 Z" fill="${P.b800}"/>
-      <path d="M-24 -40 h48 M-24 -26 h48" stroke="${P.c400}" stroke-width="2" opacity="0.7"/>
-      ${cross(0, -152, 0.68, P.g500)}
+    <g transform="translate(580 500) scale(0.78)">
+      <ellipse cx="0" cy="4" rx="66" ry="8" fill="${P.e900}" opacity="0.14"/>
+      <rect x="-52" y="-8" width="104" height="9" rx="3" fill="${P.c300}"/>
+      <rect x="-44" y="-14" width="88" height="6" rx="2.5" fill="${P.c200}"/>
+      <path d="M-36 -14 V-70 Q-36 -80 -26 -80 H26 Q36 -80 36 -70 V-14 Z" fill="${P.c200}"/>
+      <rect x="-36" y="-74" width="72" height="5" fill="${P.g500}"/>
+      <path d="M-9 0 V-34 A9 9 0 0 1 9 -34 V0 Z" fill="${P.b800}" stroke="${P.g500}" stroke-width="2"/>
+      <path d="M-26 -34 V-52 A5 5 0 0 1 -16 -52 V-34 Z" fill="${P.b700}"/>
+      <path d="M16 -34 V-52 A5 5 0 0 1 26 -52 V-34 Z" fill="${P.b700}"/>
+      <rect x="-44" y="-82" width="88" height="6" rx="2.5" fill="${P.g500}"/>
+      <path d="M-40 -82 L-4 -136 Q0 -143 4 -136 L40 -82 Z" fill="url(#roofGold)"/>
+      <path d="M0 -138 Q-7 -110 -28 -84 M0 -138 V-84 M0 -138 Q7 -110 28 -84" fill="none" stroke="${P.g600}" stroke-width="2" opacity="0.5"/>
+      <line x1="0" y1="-140" x2="0" y2="-150" stroke="${P.g500}" stroke-width="3.5"/>
+      ${cross(0, -160, 0.55, P.g500)}
     </g>
     ${church(280, 500, 1.15)}
     ${tree(100, 520, 1)}

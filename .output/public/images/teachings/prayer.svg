@@ -30,11 +30,20 @@
     <rect x="-24" y="34" width="48" height="7" rx="3" fill="#c69a3a"/>
     <path d="M0 44 l7 10 l-7 10 l-7 -10z" fill="#d9b45c"/>
   </g><g transform="translate(400 244.88) scale(0.6944)">
-    <rect x="-3.6" y="-34" width="7.2" height="52" rx="3.6" fill="#d9b45c"/>
-    <rect x="-15" y="-16" width="30" height="7.2" rx="3.6" fill="#d9b45c"/>
-    <circle cx="0" cy="-35" r="4.2" fill="#d9b45c"/>
-    <circle cx="-15" cy="-12.4" r="3.6" fill="#d9b45c"/>
-    <circle cx="15" cy="-12.4" r="3.6" fill="#d9b45c"/>
+    <g fill="#d9b45c">
+      <rect x="-3.4" y="-30" width="6.8" height="52" rx="1.4"/>
+      <rect x="-16" y="-14.2" width="32" height="6.8" rx="1.4"/>
+      <path d="M0 -40 L7 -32 L0 -25 L-7 -32 Z"/>
+      <path d="M-25 -10.8 L-17 -18 L-9 -10.8 L-17 -3.6 Z"/>
+      <path d="M25 -10.8 L17 -18 L9 -10.8 L17 -3.6 Z"/>
+      <path d="M0 30 L7 23 L0 16 L-7 23 Z"/>
+    </g>
+    <g fill="none" stroke="#d9b45c" stroke-width="1.8" stroke-linejoin="round" opacity="0.9">
+      <path d="M0 -21 L4.8 -16.6 L0 -12.2 L-4.8 -16.6 Z"/>
+      <path d="M0 3 L4.8 7.4 L0 11.8 L-4.8 7.4 Z"/>
+      <path d="M-9.5 -10.8 H-5.5 M9.5 -10.8 H5.5"/>
+      <path d="M0 -29 V-34 M0 28 V32"/>
+    </g>
   </g>
     <g transform="translate(248 500) scale(1.15)">
     <circle cx="0" cy="-58" r="44" fill="url(#glow)" opacity="0.85"/>

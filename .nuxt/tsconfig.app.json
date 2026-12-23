@@ -214,7 +214,7 @@
     "../layers/*/modules/*/*.tsx",
     "../layers/*/modules/*/*.jsx",
     "../layers/*/modules/*/*.vue",
-    "../.output",
+    "dev",
     "../server"
   ],
   "vueCompilerOptions": {

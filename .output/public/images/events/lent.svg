@@ -18,11 +18,20 @@
     <path d="M0 430 C 112.00000000000001 404.5, 224.00000000000003 445.3, 368 424.9 S 640 401.1, 800 428.3 L 800 600 L 0 600 Z" fill="#7a4a4a" opacity="1"/>
     <path d="M0 490 C 112.00000000000001 463, 224.00000000000003 506.2, 368 484.6 S 640 459.4, 800 488.2 L 800 600 L 0 600 Z" fill="#4a1010" opacity="1"/>
     <g transform="translate(400 330) scale(2.1)">
-    <rect x="-3.6" y="-34" width="7.2" height="52" rx="3.6" fill="#210606"/>
-    <rect x="-15" y="-16" width="30" height="7.2" rx="3.6" fill="#210606"/>
-    <circle cx="0" cy="-35" r="4.2" fill="#210606"/>
-    <circle cx="-15" cy="-12.4" r="3.6" fill="#210606"/>
-    <circle cx="15" cy="-12.4" r="3.6" fill="#210606"/>
+    <g fill="#210606">
+      <rect x="-3.4" y="-30" width="6.8" height="52" rx="1.4"/>
+      <rect x="-16" y="-14.2" width="32" height="6.8" rx="1.4"/>
+      <path d="M0 -40 L7 -32 L0 -25 L-7 -32 Z"/>
+      <path d="M-25 -10.8 L-17 -18 L-9 -10.8 L-17 -3.6 Z"/>
+      <path d="M25 -10.8 L17 -18 L9 -10.8 L17 -3.6 Z"/>
+      <path d="M0 30 L7 23 L0 16 L-7 23 Z"/>
+    </g>
+    <g fill="none" stroke="#210606" stroke-width="1.8" stroke-linejoin="round" opacity="0.9">
+      <path d="M0 -21 L4.8 -16.6 L0 -12.2 L-4.8 -16.6 Z"/>
+      <path d="M0 3 L4.8 7.4 L0 11.8 L-4.8 7.4 Z"/>
+      <path d="M-9.5 -10.8 H-5.5 M9.5 -10.8 H5.5"/>
+      <path d="M0 -29 V-34 M0 28 V32"/>
+    </g>
   </g>
     <path d="M400 382 Q420 430 472 452 Q440 440 446 470 Q400 436 354 470 Q360 440 328 452 Q380 430 400 382 Z" fill="#210606" opacity="0.85"/>
     <g transform="translate(150 520) scale(1.35)">
