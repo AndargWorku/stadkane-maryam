@@ -7,6 +7,13 @@ const c = useContent('teachings')
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.teachings') }],
+  webPageType: 'CollectionPage',
+  list: () =>
+    ((c.value.articles ?? []) as AnyContent[]).map((article) => ({
+      name: String(article.title),
+      path: `/teachings/${article.slug}`,
+    })),
 })
 
 const activeCategory = ref('all')

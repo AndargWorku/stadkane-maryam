@@ -8,6 +8,9 @@ const site = useSite()
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.contact') }],
+  webPageType: 'ContactPage',
+  faq: () => (c.value.faq?.items ?? []) as { q: string; a: string }[],
 })
 
 const copied = ref(false)

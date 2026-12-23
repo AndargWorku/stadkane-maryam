@@ -1,0 +1,26 @@
+{
+  "name": "St. Tsadkane Mariam Monastery",
+  "short_name": "Tsadkane Mariam",
+  "description": "Bilingual website of St. Tsadkane Mariam Monastery in Sela Dingay, Ethiopia — history, liturgy, teachings, feasts, gallery and visitor information.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fdfbf6",
+  "theme_color": "#5a1414",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

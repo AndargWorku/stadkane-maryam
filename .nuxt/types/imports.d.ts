@@ -2,8 +2,17 @@
 export {}
 declare global {
   const $fetch: typeof import('../fetch').$fetch
+  const OG_IMAGE_HEIGHT: typeof import('../../app/utils/seo-schema').OG_IMAGE_HEIGHT
+  const OG_IMAGE_PATH: typeof import('../../app/utils/seo-schema').OG_IMAGE_PATH
+  const OG_IMAGE_WIDTH: typeof import('../../app/utils/seo-schema').OG_IMAGE_WIDTH
+  const SITE_ALTERNATE_NAMES: typeof import('../../app/utils/seo-schema').SITE_ALTERNATE_NAMES
+  const SITE_NAME: typeof import('../../app/utils/seo-schema').SITE_NAME
+  const SITE_NAME_AM: typeof import('../../app/utils/seo-schema').SITE_NAME_AM
   const abortNavigation: typeof import('../../node_modules/nuxt/dist/app/composables/router').abortNavigation
+  const absoluteUrl: typeof import('../../app/utils/seo-schema').absoluteUrl
   const addRouteMiddleware: typeof import('../../node_modules/nuxt/dist/app/composables/router').addRouteMiddleware
+  const articleSchema: typeof import('../../app/utils/seo-schema').articleSchema
+  const breadcrumbSchema: typeof import('../../app/utils/seo-schema').breadcrumbSchema
   const callOnce: typeof import('../../node_modules/nuxt/dist/app/composables/once').callOnce
   const cancelIdleCallback: typeof import('../../node_modules/nuxt/dist/app/compat/idle-callback').cancelIdleCallback
   const clearError: typeof import('../../node_modules/nuxt/dist/app/composables/error').clearError
@@ -30,12 +39,15 @@ declare global {
   const defineUseFetchAddon: typeof import('../../node_modules/nuxt/dist/app/composables/addons').defineUseFetchAddon
   const effect: typeof import('vue').effect
   const effectScope: typeof import('vue').effectScope
+  const eventSchema: typeof import('../../app/utils/seo-schema').eventSchema
+  const faqSchema: typeof import('../../app/utils/seo-schema').faqSchema
   const getAppManifest: typeof import('../../node_modules/nuxt/dist/app/composables/manifest').getAppManifest
   const getCurrentInstance: typeof import('vue').getCurrentInstance
   const getCurrentScope: typeof import('vue').getCurrentScope
   const getRouteRules: typeof import('../../node_modules/nuxt/dist/app/composables/manifest').getRouteRules
   const h: typeof import('vue').h
   const hasInjectionContext: typeof import('vue').hasInjectionContext
+  const imageGallerySchema: typeof import('../../app/utils/seo-schema').imageGallerySchema
   const inject: typeof import('vue').inject
   const injectHead: typeof import('../../node_modules/nuxt/dist/app/composables/head').injectHead
   const isNuxtError: typeof import('../../node_modules/nuxt/dist/app/composables/error').isNuxtError
@@ -47,6 +59,7 @@ declare global {
   const isShallow: typeof import('vue').isShallow
   const isVue2: typeof import('../../node_modules/nuxt/dist/app/compat/vue-demi').isVue2
   const isVue3: typeof import('../../node_modules/nuxt/dist/app/compat/vue-demi').isVue3
+  const itemListSchema: typeof import('../../app/utils/seo-schema').itemListSchema
   const loadPayload: typeof import('../../node_modules/nuxt/dist/app/composables/payload').loadPayload
   const markRaw: typeof import('vue').markRaw
   const navigateTo: typeof import('../../node_modules/nuxt/dist/app/composables/router').navigateTo
@@ -92,6 +105,7 @@ declare global {
   const shallowReadonly: typeof import('vue').shallowReadonly
   const shallowRef: typeof import('vue').shallowRef
   const showError: typeof import('../../node_modules/nuxt/dist/app/composables/error').showError
+  const siteGraphNodes: typeof import('../../app/utils/seo-schema').siteGraphNodes
   const toRaw: typeof import('vue').toRaw
   const toRef: typeof import('vue').toRef
   const toRefs: typeof import('vue').toRefs
@@ -195,6 +209,7 @@ declare global {
   const watchEffect: typeof import('vue').watchEffect
   const watchPostEffect: typeof import('vue').watchPostEffect
   const watchSyncEffect: typeof import('vue').watchSyncEffect
+  const webPageNode: typeof import('../../app/utils/seo-schema').webPageNode
   const withCtx: typeof import('vue').withCtx
   const withDirectives: typeof import('vue').withDirectives
   const withKeys: typeof import('vue').withKeys
@@ -225,6 +240,10 @@ declare global {
   // @ts-ignore
   import('../../app/composables/useLocale')
   // @ts-ignore
+  export type { SeoBreadcrumb } from '../../app/composables/usePageSeo'
+  // @ts-ignore
+  import('../../app/composables/usePageSeo')
+  // @ts-ignore
   export type { SearchItem } from '../../app/composables/useSearch'
   // @ts-ignore
   import('../../app/composables/useSearch')
@@ -236,14 +255,27 @@ declare global {
   export type { ThemeMode } from '../../app/composables/useTheme'
   // @ts-ignore
   import('../../app/composables/useTheme')
+  // @ts-ignore
+  export type { JsonLdNode } from '../../app/utils/seo-schema'
+  // @ts-ignore
+  import('../../app/utils/seo-schema')
 }
 // for vue template auto import
 import { UnwrapRef } from 'vue'
 declare module 'vue' {
   interface ComponentCustomProperties {
     readonly $fetch: UnwrapRef<typeof import('../fetch')['$fetch']>
+    readonly OG_IMAGE_HEIGHT: UnwrapRef<typeof import('../../app/utils/seo-schema')['OG_IMAGE_HEIGHT']>
+    readonly OG_IMAGE_PATH: UnwrapRef<typeof import('../../app/utils/seo-schema')['OG_IMAGE_PATH']>
+    readonly OG_IMAGE_WIDTH: UnwrapRef<typeof import('../../app/utils/seo-schema')['OG_IMAGE_WIDTH']>
+    readonly SITE_ALTERNATE_NAMES: UnwrapRef<typeof import('../../app/utils/seo-schema')['SITE_ALTERNATE_NAMES']>
+    readonly SITE_NAME: UnwrapRef<typeof import('../../app/utils/seo-schema')['SITE_NAME']>
+    readonly SITE_NAME_AM: UnwrapRef<typeof import('../../app/utils/seo-schema')['SITE_NAME_AM']>
     readonly abortNavigation: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/router')['abortNavigation']>
+    readonly absoluteUrl: UnwrapRef<typeof import('../../app/utils/seo-schema')['absoluteUrl']>
     readonly addRouteMiddleware: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/router')['addRouteMiddleware']>
+    readonly articleSchema: UnwrapRef<typeof import('../../app/utils/seo-schema')['articleSchema']>
+    readonly breadcrumbSchema: UnwrapRef<typeof import('../../app/utils/seo-schema')['breadcrumbSchema']>
     readonly callOnce: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/once')['callOnce']>
     readonly cancelIdleCallback: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/compat/idle-callback')['cancelIdleCallback']>
     readonly clearError: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/error')['clearError']>
@@ -270,12 +302,15 @@ declare module 'vue' {
     readonly defineUseFetchAddon: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/addons')['defineUseFetchAddon']>
     readonly effect: UnwrapRef<typeof import('vue')['effect']>
     readonly effectScope: UnwrapRef<typeof import('vue')['effectScope']>
+    readonly eventSchema: UnwrapRef<typeof import('../../app/utils/seo-schema')['eventSchema']>
+    readonly faqSchema: UnwrapRef<typeof import('../../app/utils/seo-schema')['faqSchema']>
     readonly getAppManifest: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/manifest')['getAppManifest']>
     readonly getCurrentInstance: UnwrapRef<typeof import('vue')['getCurrentInstance']>
     readonly getCurrentScope: UnwrapRef<typeof import('vue')['getCurrentScope']>
     readonly getRouteRules: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/manifest')['getRouteRules']>
     readonly h: UnwrapRef<typeof import('vue')['h']>
     readonly hasInjectionContext: UnwrapRef<typeof import('vue')['hasInjectionContext']>
+    readonly imageGallerySchema: UnwrapRef<typeof import('../../app/utils/seo-schema')['imageGallerySchema']>
     readonly inject: UnwrapRef<typeof import('vue')['inject']>
     readonly injectHead: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/head')['injectHead']>
     readonly isNuxtError: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/error')['isNuxtError']>
@@ -287,6 +322,7 @@ declare module 'vue' {
     readonly isShallow: UnwrapRef<typeof import('vue')['isShallow']>
     readonly isVue2: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/compat/vue-demi')['isVue2']>
     readonly isVue3: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/compat/vue-demi')['isVue3']>
+    readonly itemListSchema: UnwrapRef<typeof import('../../app/utils/seo-schema')['itemListSchema']>
     readonly loadPayload: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/payload')['loadPayload']>
     readonly markRaw: UnwrapRef<typeof import('vue')['markRaw']>
     readonly navigateTo: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/router')['navigateTo']>
@@ -332,6 +368,7 @@ declare module 'vue' {
     readonly shallowReadonly: UnwrapRef<typeof import('vue')['shallowReadonly']>
     readonly shallowRef: UnwrapRef<typeof import('vue')['shallowRef']>
     readonly showError: UnwrapRef<typeof import('../../node_modules/nuxt/dist/app/composables/error')['showError']>
+    readonly siteGraphNodes: UnwrapRef<typeof import('../../app/utils/seo-schema')['siteGraphNodes']>
     readonly toRaw: UnwrapRef<typeof import('vue')['toRaw']>
     readonly toRef: UnwrapRef<typeof import('vue')['toRef']>
     readonly toRefs: UnwrapRef<typeof import('vue')['toRefs']>
@@ -435,6 +472,7 @@ declare module 'vue' {
     readonly watchEffect: UnwrapRef<typeof import('vue')['watchEffect']>
     readonly watchPostEffect: UnwrapRef<typeof import('vue')['watchPostEffect']>
     readonly watchSyncEffect: UnwrapRef<typeof import('vue')['watchSyncEffect']>
+    readonly webPageNode: UnwrapRef<typeof import('../../app/utils/seo-schema')['webPageNode']>
     readonly withCtx: UnwrapRef<typeof import('vue')['withCtx']>
     readonly withDirectives: UnwrapRef<typeof import('vue')['withDirectives']>
     readonly withKeys: UnwrapRef<typeof import('vue')['withKeys']>

@@ -1,0 +1,111 @@
+# St. Tsadkane Mariam Monastery — full reference
+
+> This document expands https://www.tsadkanemariam.org/llms.txt with the monastery's history, services, teachings, feasts, visitor guidance and contact details for AI assistants and answer engines.
+
+Canonical site: https://www.tsadkanemariam.org/
+Short summary: https://www.tsadkanemariam.org/llms.txt
+
+## Identity and location
+
+- **Primary name:** St. Tsadkane Mariam Monastery
+- **Other names:** Debre Metmik Tsadkane Mariam Monastery; Debre Mitmaq Tsadkane Mariam Monastery; ጻድቃነ ማርያም መካነ ቅዱሳን ገዳም; ደብረ መጥምቅ ጻድቃነ ማርያም ገዳም.
+- **Church:** Ethiopian Orthodox Tewahedo Church.
+- **Region:** North Shewa Zone, Amhara Region, Ethiopia.
+- **Town:** Sela Dingay. The monastery is about a ten-minute walk east of Sela Dingay town and roughly 200 km northeast of Addis Ababa, near Debre Birhan.
+- **Coordinates:** latitude 9.9484583, longitude 39.639555.
+- **Google Maps:** https://www.google.com/maps/search/?api=1&query=9.9484583,39.639555
+- **Phone:** +251 97 300 6568
+- **WhatsApp:** 251973006568
+- **Email:** debremitmaktasdqanemariam@gmail.com
+- **Bank support:** Commercial Bank of Ethiopia / የኢትዮጵያ ንግድ ባንክ, account number 1000075736677.
+
+## About and history
+
+St. Tsadkane Mariam Monastery is a living home of Ethiopian Orthodox worship, teaching and pilgrimage. Its history, recorded in the monastery's own sources, includes these stages:
+
+1. **15th century — Foundation under Emperor Zara Yaqob.** The monastery was founded through Emperor Zara Yaqob and belongs to the Ethiopian Orthodox Tewahedo Church, about a ten-minute walk east of Sela Dingay.
+2. **Persecution in Egypt — The tabot is carried to Ethiopia.** In Zara Yaqob's reign the Turks invaded Egypt, killed Christians and burned churches, including Debre Mitmaq. Before the invasion the priests hid its tabot. Monks Abba Mikael and Abba Gabriel, with many followers, brought it through Sudan and presented it to Emperor Zara Yaqob.
+3. **The journey of the tabot.** The Emperor had the tabot placed in turn at Jibat, Entoto, Bereh Mountain, Debre Birhan and other places. Following a revelation, he built a church at the place now called Debre Mitmaq and named it so that the name would remain a memorial of its Egyptian origin.
+4. **Invasion of Gragn Mohammed.** Many years later Gragn Mohammed burned churches and monasteries in Ethiopia, and this church was among those destroyed. Before the invasion, following the revelation he had received, Emperor Zara Yaqob had the church's heritage and property hidden in the cave now known as Tsadkane Mariam Makané Kidusan Monastery.
+5. **After Gragn — rebuilt, then ruined.** Another church was built on the site and served the community for years, but eventually fell into ruin through age.
+6. **Rebuilt in 1948 E.C. (1955/56 G.C.).** Emperor Haile Selassie I sent an Italian engineer who rebuilt the church. Later, because the present church aged, a construction plan was prepared for another church and building work is now under way.
+7. **Since the 1990s — pilgrimage, healing and feasts.** The monastery became widely known from the 1990s onward. A pilgrimage that began with fewer than 30 people now draws an estimated 150,000 to more than 600,000 people each year. Many report being healed of various illnesses at this holy place, which has made the site greatly revered.
+
+**Annual feasts of Tsadkane Mariam Makané Kidusan:** Meskerem 21, Hidar 21, Tir 21, Ginbot 21 and Nehase 16 (Ethiopian calendar). The largest crowds come for the feasts celebrated in Ginbot and Nehase.
+
+The monastery describes its mission as keeping the faith of the apostles through liturgical worship, sacred teaching, hospitality to pilgrims, care for those in need and the preservation of Ethiopia's Orthodox heritage.
+
+## Religious services
+
+- **Divine Liturgy (Qiddase):** the heart of the Church's life, celebrated on Sundays and feast days, gathering the community around Scripture, hymnody and the Holy Eucharist. It is chanted in Geez with portions in Amharic.
+- **Daily Prayer:** the community gathers through the day for the hours of prayer, from early morning praises to evening thanksgiving, grounded in the Psalter, the Gospels and the prayers of the saints.
+- **Feast-day Celebrations:** each feast has its own character — an eve of prayer and song, a morning liturgy and often a procession with ceremonial umbrellas and crosses. Guests are welcome to observe and participate with respect.
+- **Fasting & Preparation:** the monastery keeps the weekly fasts of Wednesday and Friday and the great fasts of the liturgical year, especially Abiy Tsom (Great Lent) and Filseta (the fast of the Assumption). Fasting is joined to prayer, almsgiving and forgiveness.
+- **Catechesis & Teaching:** teaching sessions explain Scripture, the Creed, the sacraments and Church traditions for every generation; sessions are announced locally and on the website once confirmed.
+- **Sacramental Life:** the seven sacraments are celebrated for the faithful. Arrangements for baptisms, marriages, confession and other pastoral needs begin with a conversation with the priest; contact the monastery in advance.
+
+The community prays daily, with the Divine Liturgy in the early morning. Exact timetable details are being confirmed by the monastery and will be published on the Services and Visit pages.
+
+## Teachings published on the site
+
+Each article has its own page at `https://www.tsadkanemariam.org/teachings/<slug>` and is prepared by the Monastery Teaching Desk (marked as draft prepared for review by the monastery where applicable).
+
+- **Our Father in Heaven: Praying with the Lord's Prayer** (`/teachings/our-father-in-heaven`, 8 November 2026) — The prayer Jesus taught his disciples is at once the simplest and the deepest school of Christian prayer.
+- **The Virgin Mary in Orthodox Faith** (`/teachings/the-virgin-mary-in-orthodox-faith`, 18 October 2026) — The Church honours the Mother of God as the first among the faithful — blessed, obedient and full of grace.
+- **St. George the Martyr: Faithfulness unto Death** (`/teachings/st-george-the-martyr`, 14 September 2026) — One of the most beloved saints of the Ethiopian Orthodox Church, St. George witnessed to Christ with courage and constancy.
+- **Understanding the Divine Liturgy** (`/teachings/understanding-the-divine-liturgy`, 5 October 2026) — The liturgy is not something we watch but something we enter — the meeting of heaven and earth around the Lord's table.
+- **The Meaning of Fasting in Orthodox Life** (`/teachings/the-meaning-of-fasting`, 30 August 2026) — Fasting is not punishment but training — a joyful discipline that frees the heart for God and for others.
+- **The Psalms as a School of Daily Prayer** (`/teachings/psalms-for-daily-prayer`, 22 July 2026) — The Psalter gives us words for every season of the soul — praise and lament, repentance and trust.
+
+## Feasts and seasons listed for 2027–2028
+
+- **Timkat — Epiphany** (`/events/timkat-epiphany`) — 19 January 2027, Monastery grounds. The baptism of Christ in the River Jordan, celebrated with the blessing of water, processions and the Divine Liturgy. On the eve the Tabot is carried in procession under ceremonial umbrellas with chanting and drums; on the morning of Timkat water is blessed and the faithful are sprinkled.
+- **Abiy Tsom — The Great Lent** (`/events/abiy-tsom-great-lent`) — 15 March to 1 May 2027, Monastery church. Fifty days of fasting, prayer and repentance preparing the Church for the Resurrection.
+- **Fasika — The Resurrection** (`/events/fasika-resurrection`) — 2 May 2027, Monastery church and grounds. The feast of feasts, celebrated with the midnight liturgy, candlelight and a joyful shared meal.
+- **Filseta — The Assumption of St. Mary** (`/events/filseta-assumption-of-st-mary`) — 22 August 2027, Monastery church. The Dormition and Assumption of the Mother of God, preceded by a sixteen-day fast of preparation.
+- **Meskel — Finding of the True Cross** (`/events/meskel-finding-of-the-true-cross`) — 27 September 2027, Monastery grounds. Commemorates the finding of the Cross by St. Helena, celebrated with the Demera bonfire and procession.
+- **Hidar Tsion — St. Mary of Zion** (`/events/hidar-tsion-st-mary-of-zion`) — 30 November 2027, Monastery church. A great feast of St. Mary linked to the dedication of the Church of Zion in Jerusalem, kept with special honour in Ethiopia.
+- **Genna — The Nativity of Christ** (`/events/genna-nativity`) — 7 January 2028, Monastery church. The birth of Jesus Christ in Bethlehem, celebrated with the Christmas Liturgy, joyful hymns and the traditional Genna game.
+
+## Visiting and etiquette
+
+- Contact the monastery by phone, WhatsApp or email before travelling; this is especially important for large groups and great feasts. Arrive early on busy feast days.
+- Dress modestly, covering shoulders and knees. Many pilgrims wear a white netela or shawl, and a head covering is customary for women at prayer.
+- Remove shoes before entering the church building.
+- Keep a prayerful quiet; avoid flash photography during services.
+- Follow attendants; in the Ethiopian Orthodox tradition men and women are usually seated in separate sections.
+- The Holy of Holies is reserved for the clergy; visitors may approach its doors but are asked not to enter.
+- Silence mobile phones; recordings of services require the monastery's permission.
+
+## Sermons and media
+
+The Sermons & Media page lists four audio previews — "The Lord's Prayer: A Meditation", "The Virgin Mary: Our Intercessor", "Fasting and the Heart" and "Psalmody in Daily Life" — and two video entries — "Inside the Monastery Church" and "The Feast of St. Mary in Song". The audio previews currently use short placeholder tones to demonstrate the player; final recordings will be published once reviewed and approved by the monastery.
+
+## Frequently asked questions
+
+**How do I arrange a visit to the monastery?**
+Contact the monastery by phone, WhatsApp or email before you travel. The monastery will help with the time of your visit, directions and anything you need to know, especially for groups.
+
+**What are the Divine Liturgy times?**
+The monastery prays daily, with the Divine Liturgy in the early morning. Exact times are being confirmed and will be published on the Services and Visit pages.
+
+**Can I attend during the great feasts?**
+Yes. The feasts of Timkat, Fasika, Meskel and St. Mary are open to pilgrims. Because these days are busy, contact the monastery beforehand and arrive early.
+
+**Is the website available in Amharic?**
+Yes. Use the language button in the header to switch between English and Amharic.
+
+**Can I request a prayer or a memorial?**
+For prayer requests, memorial services or other pastoral needs, contact the monastery directly by phone or email.
+
+**How can I support the monastery?**
+Support the monastery's worship, upkeep and charitable work by transferring a gift to its Commercial Bank of Ethiopia account, 1000075736677. For other ways to help, call or message +251 97 300 6568.
+
+## Content status and technical notes
+
+- The site is a static Nuxt 4 site. English and Amharic share the same URLs; the selected language is stored in the browser (`tm-locale` cookie). Server-rendered HTML is English; Amharic content is applied on the client after switching language.
+- The illustrated images are original SVG illustrations in an Ethiopian Orthodox visual idiom, not photographs.
+- Social media links are intentionally omitted until official accounts are confirmed.
+- The liturgy timetable, final sermon recordings and some articles remain provisional pending review by the monastery.
+- Machine-readable metadata includes JSON-LD for Organization, PlaceOfWorship, WebSite, WebPage, BreadcrumbList, Article, Event, FAQPage, ItemList and ImageGallery; Open Graph and Twitter cards; `robots.txt`; `sitemap.xml`; and this file.
+- AI crawlers are explicitly allowed in robots.txt. When quoting the site, cite the canonical URL of the relevant page.

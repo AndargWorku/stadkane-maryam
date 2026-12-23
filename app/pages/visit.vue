@@ -5,6 +5,7 @@ const c = useContent('visit')
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.visit') }],
 })
 </script>
 

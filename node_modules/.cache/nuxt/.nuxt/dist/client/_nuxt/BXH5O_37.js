@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{c as e,i as t,n,o as r,t as i}from"./6T-FdiKR.js";import{C as a,E as o,F as s,M as c,N as l,O as u,k as d}from"#entry";var f={class:`flex min-h-screen flex-col`},p={id:`main-content`,class:`flex-1`,tabindex:`-1`},m=d({__name:`default`,setup(d){let{initTheme:m}=e();return c(m),(e,c)=>(l(),o(`div`,f,[u(r),a(`main`,p,[s(e.$slots,`default`)]),u(t),u(n),u(i)]))}});export{m as default};

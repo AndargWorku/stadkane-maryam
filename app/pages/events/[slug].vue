@@ -1,11 +1,15 @@
 <script setup lang="ts">
 import type { AnyContent } from '~/composables/useContent'
+import { eventSchema } from '~/utils/seo-schema'
 
 const route = useRoute()
-const { t } = useLocale()
+const { t, locale } = useLocale()
 const c = useContent('events')
+const config = useRuntimeConfig()
+const siteUrl = String(config.public.siteUrl || '').replace(/\/$/, '')
 
 const slug = computed(() => String(route.params.slug))
+const seoUrl = computed(() => `${siteUrl}/events/${slug.value}`)
 
 const event = computed<AnyContent>(() => {
   const found = (c.value.events ?? []).find((item: AnyContent) => item.slug === slug.value)
@@ -31,7 +35,24 @@ usePageSeo({
   title: () => event.value.title,
   description: () => event.value.excerpt,
   image: () => event.value.image,
-  type: 'article',
+  imageAlt: () => event.value.imageAlt || event.value.title,
+  breadcrumbs: () => [
+    { label: t('nav.events'), to: '/events' },
+    { label: event.value.title },
+  ],
+  jsonLd: () => [
+    eventSchema({
+      siteUrl,
+      url: seoUrl.value,
+      title: event.value.title,
+      description: [event.value.excerpt, ...((event.value.description ?? []) as string[])].join(' '),
+      image: event.value.image,
+      startDate: event.value.dateStart,
+      endDate: event.value.dateEnd || undefined,
+      location: event.value.location,
+      locale: locale.value,
+    }),
+  ],
 })
 </script>
 

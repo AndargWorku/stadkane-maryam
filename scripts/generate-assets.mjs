@@ -953,6 +953,18 @@ for (const [rel, svg] of Object.entries(images)) {
 }
 
 /* ------------------------------------------------------------------ */
+/* Raster previews for teaching and event Article/Event structured data */
+/* ------------------------------------------------------------------ */
+
+for (const [rel, svg] of Object.entries(images)) {
+  if (!/^images\/(teachings|events)\//.test(rel)) continue
+  const png = new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } }).render().asPng()
+  const target = pub(rel.replace(/\.svg$/, '.png'))
+  await writeFile(target, png)
+  count += 1
+}
+
+/* ------------------------------------------------------------------ */
 /* Favicon                                                             */
 /* ------------------------------------------------------------------ */
 
@@ -973,6 +985,18 @@ const favicon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 `
 await writeFile(pub('favicon.svg'), favicon, 'utf8')
 count += 1
+
+const iconSizes = {
+  'favicon-32.png': 32,
+  'apple-touch-icon.png': 180,
+  'icon-192.png': 192,
+  'icon-512.png': 512,
+}
+for (const [name, size] of Object.entries(iconSizes)) {
+  const png = new Resvg(favicon, { fitTo: { mode: 'width', value: size } }).render().asPng()
+  await writeFile(pub(name), png)
+  count += 1
+}
 
 /* ------------------------------------------------------------------ */
 /* OG cover (PNG via resvg)                                            */
@@ -1085,4 +1109,4 @@ for (const [rel, cfg] of Object.entries(audioTracks)) {
   count += 1
 }
 
-console.log(`Generated ${count} assets in public/ (${Object.keys(images).length} illustrations, OG image, favicon, ${Object.keys(audioTracks).length} audio tracks).`)
+console.log(`Generated ${count} assets in public/ (${Object.keys(images).length} illustrations, OG image, favicon + PNG icons, teaching/event PNG previews, ${Object.keys(audioTracks).length} audio tracks).`)

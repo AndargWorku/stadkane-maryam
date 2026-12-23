@@ -16,25 +16,35 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      htmlAttrs: { lang: 'en' },
+      htmlAttrs: { lang: 'en', dir: 'ltr' },
       title: siteName,
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'theme-color', content: '#5a1414' },
+        { name: 'application-name', content: siteName },
+        { name: 'apple-mobile-web-app-title', content: 'Tsadkane Mariam' },
+        { name: 'format-detection', content: 'telephone=no' },
         {
           name: 'description',
           content:
             'The official bilingual website of St. Tsadkane Mariam Monastery — history, Divine Liturgy, teachings, feasts, gallery, sermons and visitor information.',
         },
-        { property: 'og:type', content: 'website' },
-        { property: 'og:site_name', content: siteName },
-        { property: 'og:image', content: `${siteUrl}/images/og-cover.png` },
-        { name: 'twitter:card', content: 'summary_large_image' },
+        { name: 'robots', content: 'noindex, nofollow' },
+        { name: 'googlebot', content: 'noindex, nofollow' },
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
-        { rel: 'apple-touch-icon', href: '/images/og-cover.png' },
+        { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32.png' },
+        { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' },
+        { rel: 'manifest', href: '/site.webmanifest' },
+        { rel: 'sitemap', type: 'application/xml', href: '/sitemap.xml' },
+        {
+          rel: 'alternate',
+          type: 'text/plain',
+          href: '/llms.txt',
+          title: 'LLM-friendly site summary (llms.txt)',
+        },
         { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
         { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
         {

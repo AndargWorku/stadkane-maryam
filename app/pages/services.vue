@@ -5,6 +5,7 @@ const c = useContent('services')
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.services') }],
 })
 
 const schedule = computed(() => c.value.schedule)

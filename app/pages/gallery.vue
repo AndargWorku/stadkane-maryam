@@ -1,13 +1,35 @@
 <script setup lang="ts">
 import type { AnyContent } from '~/composables/useContent'
+import { imageGallerySchema } from '~/utils/seo-schema'
 
-const { t } = useLocale()
+const { t, locale } = useLocale()
 const c = useContent('gallery')
 const site = useSite()
+const config = useRuntimeConfig()
+const siteUrl = String(config.public.siteUrl || '').replace(/\/$/, '')
+const pageUrl = computed(() => `${siteUrl}/gallery`)
+const seoImages = computed<{ src: string; alt?: string; caption?: string; credit?: string }[]>(() =>
+  ((c.value.albums ?? []) as AnyContent[]).flatMap(
+    (album) => (album.images ?? []) as { src: string; alt?: string; caption?: string; credit?: string }[],
+  ),
+)
 
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.gallery') }],
+  webPageType: 'CollectionPage',
+  mainEntityId: () => `${pageUrl.value}#gallery`,
+  jsonLd: () => [
+    imageGallerySchema({
+      siteUrl,
+      url: pageUrl.value,
+      title: c.value.seo.title,
+      description: c.value.seo.description,
+      locale: locale.value,
+      images: seoImages.value,
+    }),
+  ],
 })
 
 const albums = computed<AnyContent[]>(() => c.value.albums ?? [])

@@ -1,4 +1,52 @@
+# Search engines and AI assistants are welcome to crawl and cite this site.
+# Canonical site: https://www.tsadkanemariam.org
+# LLM-friendly summary: https://www.tsadkanemariam.org/llms.txt
+# Full LLM-friendly reference: https://www.tsadkanemariam.org/llms-full.txt
+
 User-agent: *
+Allow: /
+
+# AI search and assistant crawlers — explicitly allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://www.tsadkanemariam.org/sitemap.xml

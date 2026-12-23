@@ -1,6 +1,15 @@
 import teachings from '../../content/en/teachings.json'
 import events from '../../content/en/events.json'
 
+function escapeXml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;')
+}
+
 export default defineEventHandler((event) => {
   const config = useRuntimeConfig(event)
   const base = String(config.public.siteUrl || '').replace(/\/$/, '')
@@ -21,22 +30,22 @@ export default defineEventHandler((event) => {
 
   const entries: string[] = []
 
-  for (const page of staticPages) {
+  function entry(loc: string, lastmod: string, changefreq: string, priority: string) {
     entries.push(
-      `  <url>\n    <loc>${base}${page.path === '/' ? '/' : page.path}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${page.changefreq}</changefreq>\n    <priority>${page.priority}</priority>\n  </url>`,
+      `  <url>\n    <loc>${escapeXml(loc)}</loc>\n    <lastmod>${lastmod}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`,
     )
+  }
+
+  for (const page of staticPages) {
+    entry(`${base}${page.path === '/' ? '/' : page.path}`, today, page.changefreq, page.priority)
   }
 
   for (const article of teachings.articles) {
-    entries.push(
-      `  <url>\n    <loc>${base}/teachings/${article.slug}</loc>\n    <lastmod>${article.date}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`,
-    )
+    entry(`${base}/teachings/${article.slug}`, article.date || today, 'monthly', '0.7')
   }
 
   for (const item of events.events) {
-    entries.push(
-      `  <url>\n    <loc>${base}/events/${item.slug}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
-    )
+    entry(`${base}/events/${item.slug}`, today, 'monthly', '0.6')
   }
 
   setHeader(event, 'content-type', 'application/xml; charset=utf-8')

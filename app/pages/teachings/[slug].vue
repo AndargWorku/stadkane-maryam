@@ -1,11 +1,15 @@
 <script setup lang="ts">
 import type { AnyContent } from '~/composables/useContent'
+import { articleSchema } from '~/utils/seo-schema'
 
 const route = useRoute()
-const { t, formatDate } = useLocale()
+const { t, formatDate, locale } = useLocale()
 const c = useContent('teachings')
+const config = useRuntimeConfig()
+const siteUrl = String(config.public.siteUrl || '').replace(/\/$/, '')
 
 const slug = computed(() => String(route.params.slug))
+const seoUrl = computed(() => `${siteUrl}/teachings/${slug.value}`)
 
 const item = computed<AnyContent>(() => {
   const found = (c.value.articles ?? []).find((article: AnyContent) => article.slug === slug.value)
@@ -30,7 +34,29 @@ usePageSeo({
   title: () => item.value.title,
   description: () => item.value.excerpt,
   image: () => item.value.image,
+  imageAlt: () => item.value.imageAlt || item.value.title,
   type: 'article',
+  breadcrumbs: () => [
+    { label: t('nav.teachings'), to: '/teachings' },
+    { label: item.value.title },
+  ],
+  publishedTime: () => item.value.date,
+  modifiedTime: () => item.value.date,
+  section: () => categoryName.value,
+  jsonLd: () => [
+    articleSchema({
+      siteUrl,
+      url: seoUrl.value,
+      title: item.value.title,
+      description: item.value.excerpt,
+      image: item.value.image,
+      datePublished: item.value.date,
+      dateModified: item.value.date,
+      author: item.value.author,
+      section: categoryName.value,
+      locale: locale.value,
+    }),
+  ],
 })
 </script>
 

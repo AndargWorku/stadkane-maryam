@@ -7,6 +7,13 @@ const c = useContent('events')
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.events') }],
+  webPageType: 'CollectionPage',
+  list: () =>
+    ((c.value.events ?? []) as AnyContent[]).map((item) => ({
+      name: String(item.title),
+      path: `/events/${item.slug}`,
+    })),
 })
 
 const activeCategory = ref('all')

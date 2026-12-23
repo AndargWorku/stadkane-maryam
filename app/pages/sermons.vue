@@ -8,6 +8,8 @@ const site = useSite()
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.sermons') }],
+  webPageType: 'CollectionPage',
 })
 
 const typeFilter = ref<'all' | 'audio' | 'video'>('all')

@@ -9,6 +9,10 @@ const is404 = computed(() => props.error.statusCode === 404)
 
 useHead({
   title: () => `${props.error.statusCode || 500} — ${is404.value ? t('labels.notFoundTitle') : t('labels.errorTitle')}`,
+  meta: [
+    { name: 'robots', content: 'noindex, nofollow' },
+    { name: 'googlebot', content: 'noindex, nofollow' },
+  ],
 })
 </script>
 

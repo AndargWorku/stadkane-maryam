@@ -7,6 +7,8 @@ const c = useContent('about')
 usePageSeo({
   title: () => c.value.seo.title,
   description: () => c.value.seo.description,
+  breadcrumbs: () => [{ label: t('nav.about') }],
+  webPageType: 'AboutPage',
 })
 
 const lightboxOpen = ref(false)

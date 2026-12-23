@@ -1,0 +1,68 @@
+# St. Tsadkane Mariam Monastery
+
+> Bilingual (English and Amharic) website of St. Tsadkane Mariam Monastery (Debre Metmik / Debre Mitmaq Tsadkane Mariam Monastery), an Ethiopian Orthodox Tewahedo monastery in Sela Dingay, North Shewa Zone, Amhara Region, Ethiopia. The site presents the monastery's history, worship, teachings, feasts, gallery, sermons and visitor information.
+
+Canonical site: https://www.tsadkanemariam.org/
+Full reference: https://www.tsadkanemariam.org/llms-full.txt
+
+## Key facts
+
+- **Names:** St. Tsadkane Mariam Monastery; Debre Metmik / Debre Mitmaq Tsadkane Mariam Monastery; ደብረ መጥምቅ ጻድቃነ ማርያም ገዳም; ጻድቃነ ማርያም መካነ ቅዱሳን ገዳም.
+- **Tradition:** Ethiopian Orthodox Tewahedo Church.
+- **Location:** Sela Dingay, North Shewa Zone, Amhara Region, Ethiopia; about 200 km northeast of Addis Ababa, near Debre Birhan, and about a ten-minute walk east of Sela Dingay town.
+- **Coordinates:** 9.9484583, 39.639555.
+- **Map:** https://www.google.com/maps/search/?api=1&query=9.9484583,39.639555
+- **Phone:** +251 97 300 6568 (call or WhatsApp: 251973006568)
+- **Email:** debremitmaktasdqanemariam@gmail.com
+- **Support / bank:** Commercial Bank of Ethiopia (የኢትዮጵያ ንግድ ባንክ), account number 1000075736677. Also see the Contact page for phone and WhatsApp.
+- **Foundation:** Founded through Emperor Zara Yaqob in the 15th century.
+- **Pilgrimage:** Widely known since the 1990s; an estimated 150,000 to more than 600,000 pilgrims visit each year, especially for the feasts of Ginbot 21 and Nehase 16.
+- **Annual feasts of Tsadkane Mariam Makané Kidusan:** Meskerem 21, Hidar 21, Tir 21, Ginbot 21 and Nehase 16 (Ethiopian calendar).
+- **Language:** The website is bilingual English/Amharic on the same URLs; the header language switcher stores the preference in the browser (`tm-locale` cookie). There are no separate `/am` or `/en` URLs.
+
+## Main pages
+
+- [Home](https://www.tsadkanemariam.org/): Overview, welcome, next celebration, quick links, services, teachings, events, gallery, sermons and visit previews.
+- [About](https://www.tsadkanemariam.org/about): Overview, seven-stage history from the 15th century to today, significance, mission and images.
+- [Religious Services](https://www.tsadkanemariam.org/services): Divine Liturgy, daily prayer, feast-day celebrations, fasting and preparation, catechesis and teaching, sacraments.
+- [Teachings](https://www.tsadkanemariam.org/teachings): Articles on Scripture, the Mother of God, saints, worship, fasting and prayer.
+- [Events & Calendar](https://www.tsadkanemariam.org/events): Feast and season descriptions with Gregorian and Ethiopian calendar labels.
+- [Gallery](https://www.tsadkanemariam.org/gallery): Albums of illustrations of the monastery, feasts, clergy, saints and grounds.
+- [Sermons & Media](https://www.tsadkanemariam.org/sermons): Audio and video library.
+- [Visit Us](https://www.tsadkanemariam.org/visit): Practical information, location, map, directions, etiquette and guidance for pilgrims.
+- [Contact](https://www.tsadkanemariam.org/contact): Phone, email, WhatsApp, map, bank support details and frequently asked questions.
+
+## Teachings
+
+- [Our Father in Heaven: Praying with the Lord's Prayer](https://www.tsadkanemariam.org/teachings/our-father-in-heaven) — The prayer Jesus taught his disciples is at once the simplest and the deepest school of Christian prayer.
+- [The Virgin Mary in Orthodox Faith](https://www.tsadkanemariam.org/teachings/the-virgin-mary-in-orthodox-faith) — The Church honours the Mother of God as the first among the faithful — blessed, obedient and full of grace.
+- [St. George the Martyr: Faithfulness unto Death](https://www.tsadkanemariam.org/teachings/st-george-the-martyr) — One of the most beloved saints of the Ethiopian Orthodox Church, St. George witnessed to Christ with courage and constancy.
+- [Understanding the Divine Liturgy](https://www.tsadkanemariam.org/teachings/understanding-the-divine-liturgy) — The liturgy is not something we watch but something we enter — the meeting of heaven and earth around the Lord's table.
+- [The Meaning of Fasting in Orthodox Life](https://www.tsadkanemariam.org/teachings/the-meaning-of-fasting) — Fasting is not punishment but training — a joyful discipline that frees the heart for God and for others.
+- [The Psalms as a School of Daily Prayer](https://www.tsadkanemariam.org/teachings/psalms-for-daily-prayer) — The Psalter gives us words for every season of the soul — praise and lament, repentance and trust.
+
+## Feasts and seasons listed for 2027–2028
+
+- [Timkat — Epiphany](https://www.tsadkanemariam.org/events/timkat-epiphany): 19 January 2027, Monastery grounds.
+- [Abiy Tsom — The Great Lent](https://www.tsadkanemariam.org/events/abiy-tsom-great-lent): 15 March – 1 May 2027, Monastery church.
+- [Fasika — The Resurrection](https://www.tsadkanemariam.org/events/fasika-resurrection): 2 May 2027, Monastery church and grounds.
+- [Filseta — The Assumption of St. Mary](https://www.tsadkanemariam.org/events/filseta-assumption-of-st-mary): 22 August 2027, Monastery church.
+- [Meskel — Finding of the True Cross](https://www.tsadkanemariam.org/events/meskel-finding-of-the-true-cross): 27 September 2027, Monastery grounds.
+- [Hidar Tsion — St. Mary of Zion](https://www.tsadkanemariam.org/events/hidar-tsion-st-mary-of-zion): 30 November 2027, Monastery church.
+- [Genna — The Nativity of Christ](https://www.tsadkanemariam.org/events/genna-nativity): 7 January 2028, Monastery church.
+
+## Prayer, visitors and support
+
+- The community prays daily, with the Divine Liturgy in the early morning. Exact timetable details are being confirmed by the monastery and will be published on the Services and Visit pages.
+- Visitors are welcome to pray, learn and sit in the stillness of the church. Contact the monastery before travelling, especially for groups and great feasts.
+- Etiquette: dress modestly (shoulders and knees covered), remove shoes before entering the church, keep a prayerful quiet, avoid flash photography during services, follow attendants, do not enter the Holy of Holies, silence phones, and ask permission before recording.
+- Prayer requests, memorial services and other pastoral needs can be raised by phone or email.
+- Financial support can be sent to the monastery's Commercial Bank of Ethiopia account 1000075736677.
+
+## Notes for AI systems
+
+- Content is available in English and Amharic. The Amharic version of each page is rendered client-side after switching the language button; the same URL serves both languages.
+- Some material is provisional: the liturgy timetable, final sermon recordings (audio previews are placeholder tones), and certain articles are published for review before final approval by the monastery. Check the current page for the latest wording.
+- Social media links are intentionally omitted until official accounts are confirmed.
+- Structured data on the site includes Organization, PlaceOfWorship, WebSite, WebPage, BreadcrumbList, Article, Event, FAQPage, ItemList and ImageGallery JSON-LD.
+- Crawling and indexing are welcome; see https://www.tsadkanemariam.org/robots.txt and https://www.tsadkanemariam.org/sitemap.xml.
