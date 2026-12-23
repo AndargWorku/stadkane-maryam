@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#611717"/><stop offset="1" stop-color="#350b0b"/></linearGradient>
+    <linearGradient id="fgd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0dea3"/><stop offset="1" stop-color="#c69a3a"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#fbg)"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="url(#fgd)" stroke-width="2" opacity="0.85"/>
+  <path d="M32 12 L35.2 20.6 L43 17.8 L39.6 26 L48 29 L39.6 32 L43 40.2 L35.2 37.4 L32 46 L28.8 37.4 L21 40.2 L24.4 32 L16 29 L24.4 26 L21 17.8 L28.8 20.6 Z" fill="url(#fgd)" opacity="0.22"/>
+  <rect x="29.2" y="13" width="5.6" height="38" rx="2.8" fill="url(#fgd)"/>
+  <rect x="21" y="24" width="22" height="5.6" rx="2.8" fill="url(#fgd)"/>
+  <circle cx="32" cy="13" r="3.8" fill="#f0dea3"/>
+  <circle cx="21" cy="26.8" r="3" fill="#e5c76e"/>
+  <circle cx="43" cy="26.8" r="3" fill="#e5c76e"/>
+</svg>

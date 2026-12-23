@@ -1,0 +1,104 @@
+{
+  "seo": {
+    "title": "St. Tsadkane Mariam Monastery",
+    "description": "The bilingual home of St. Tsadkane Mariam Monastery — Ethiopian Orthodox Tewahedo worship, history, teachings, feasts, sermons and visitor information."
+  },
+  "hero": {
+    "eyebrow": "Ethiopian Orthodox Tewahedo Monastery",
+    "titleLine1": "A sanctuary of",
+    "titleHighlight": "prayer & heritage",
+    "subtitle": "Welcome to St. Tsadkane Mariam Monastery — a living home of Orthodox worship, ancient teaching and quiet pilgrimage, where the faith of the apostles has been kept through the generations.",
+    "primaryCta": "Plan your visit",
+    "secondaryCta": "Explore teachings",
+    "image": "/images/hero-monastery.svg",
+    "imageAlt": "Illustration of the monastery church standing on a hill at golden hour",
+    "badge": {
+      "label": "Next celebration",
+      "text": "Timkat — Epiphany",
+      "meta": "Tir 11 · 19 January 2027"
+    },
+    "chips": ["Liturgy & daily prayer", "Sacred teaching & music", "Pilgrims welcome"],
+    "scroll": "Discover the monastery"
+  },
+  "intro": {
+    "eyebrow": "Welcome",
+    "title": "A quiet place where heaven and earth meet",
+    "paragraphs": [
+      "For centuries, monasteries have been the heart of Ethiopian Orthodox life — places of unceasing prayer, careful learning and gentle hospitality. St. Tsadkane Mariam Monastery continues this living tradition, keeping the liturgy, the fasts and the feasts of the Church with reverence.",
+      "Whether you come to pray, to learn, or simply to sit in the stillness of the church, you are welcome here. This website is a doorway: to our history, our worship, and the teaching that has shaped generations."
+    ],
+    "quote": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+    "quoteRef": "Matthew 11:28",
+    "image": "/images/home-welcome.svg",
+    "imageAlt": "Illustration of the monastery courtyard with its church, bell tower and an ancient processional cross",
+    "imageCaption": "The church and courtyard — a place of prayer and welcome.",
+    "stats": [
+      { "value": "Bilingual", "label": "Worship and teaching in Amharic and Geez" },
+      { "value": "Daily", "label": "A rhythm of prayer and liturgical life" },
+      { "value": "Open", "label": "To pilgrims and respectful visitors" }
+    ]
+  },
+  "quickLinks": [
+    {
+      "to": "/about",
+      "title": "About the Monastery",
+      "text": "Discover the story, mission and heritage of the monastery.",
+      "icon": "landmark"
+    },
+    {
+      "to": "/services",
+      "title": "Religious Services",
+      "text": "Learn about the Divine Liturgy, prayers and feast-day worship.",
+      "icon": "church"
+    },
+    {
+      "to": "/teachings",
+      "title": "Spiritual Teachings",
+      "text": "Read reflections on Scripture, the saints and Orthodox life.",
+      "icon": "book-open"
+    },
+    {
+      "to": "/visit",
+      "title": "Visit the Monastery",
+      "text": "Plan your pilgrimage with directions and visitor guidance.",
+      "icon": "map-pin"
+    }
+  ],
+  "services": {
+    "eyebrow": "Religious services",
+    "title": "Gathered in worship",
+    "text": "The life of the monastery is ordered around prayer, the Eucharistic liturgy and the feasts of the Church."
+  },
+  "teachings": {
+    "eyebrow": "Spiritual teachings",
+    "title": "Ancient teaching for daily life",
+    "text": "Carefully prepared articles on Scripture, the saints, St. Mary and the Orthodox faith."
+  },
+  "events": {
+    "eyebrow": "Feasts & celebrations",
+    "title": "The liturgical year",
+    "text": "From Timkat to Meskel, the monastery keeps the great feasts of the Church — with dates shown in both the Ethiopian and Gregorian calendars."
+  },
+  "gallery": {
+    "eyebrow": "Life at the monastery",
+    "title": "Moments of grace",
+    "text": "Scenes of worship, heritage and the quiet beauty of the monastery grounds."
+  },
+  "sermons": {
+    "eyebrow": "Sermons & media",
+    "title": "Listen, watch, reflect",
+    "text": "Approved audio teachings and videos to accompany you in prayer and study."
+  },
+  "visit": {
+    "eyebrow": "Visit us",
+    "title": "Come and see",
+    "text": "The monastery is a place of prayer first, and a place of welcome for every pilgrim and guest. Let us help you prepare for your visit with practical directions, visiting guidance and direct contact.",
+    "points": [
+      "Directions and practical travel information",
+      "Guidance for a respectful visit",
+      "Direct contact before you travel"
+    ],
+    "image": "/images/visit-gate.svg",
+    "imageAlt": "Illustration of the monastery entrance gate framed by arches and golden light"
+  }
+}

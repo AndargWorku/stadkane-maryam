@@ -1,0 +1,152 @@
+{
+  "seo": {
+    "title": "Religious Services",
+    "description": "Discover the religious services of St. Tsadkane Mariam Monastery — the Divine Liturgy, daily prayers, feast-day celebrations, fasting, catechesis and sacramental life."
+  },
+  "hero": {
+    "eyebrow": "Religious Services",
+    "title": "Worship in the Orthodox tradition",
+    "subtitle": "The monastery's day is woven from prayer, the Divine Liturgy and the feasts of the Church. Here you can learn what each service is and how to take part with respect."
+  },
+  "intro": {
+    "title": "A rhythm of prayer",
+    "text": "Orthodox worship engages the whole person — body, mind and spirit — through word, chant, incense, light and silence. The descriptions below are offered for general understanding. For pastoral guidance, please speak with the monastery directly."
+  },
+  "services": [
+    {
+      "id": "liturgy",
+      "icon": "church",
+      "name": "Divine Liturgy",
+      "amharicName": "ቅዱስ ቁርባን",
+      "summary": "The central act of Orthodox worship, in which the faithful receive the Body and Blood of Christ.",
+      "description": "The Divine Liturgy (Qiddase) is the heart of the Church's life. Celebrated on Sundays and feast days, it gathers the community around Scripture, hymnody and the Holy Eucharist. The liturgy is chanted in Geez with portions in Amharic and is served with deep reverence and stillness.",
+      "points": [
+        "Celebrated on Sundays and major feast days",
+        "Chanted in Geez and Amharic",
+        "Fasting from food and drink is customary before receiving Communion",
+        "Confession and preparation are arranged with the priest"
+      ]
+    },
+    {
+      "id": "prayers",
+      "icon": "sunrise",
+      "name": "Daily Prayer",
+      "amharicName": "ጸሎተ ሰዓታት",
+      "summary": "The daily hours of prayer that sanctify time and keep the mind turned toward God.",
+      "description": "Following the practice of the Church, the community gathers through the day for the hours of prayer — from the early morning praises to the evening thanksgiving. The Psalter, the Gospels and the prayers of the saints form the backbone of this daily offering.",
+      "points": [
+        "Morning, midday and evening prayer hours",
+        "The Psalter is read and chanted through the week",
+        "Visitors may join quietly at the back of the church",
+        "You are welcome to bring your own prayer book"
+      ]
+    },
+    {
+      "id": "feasts",
+      "icon": "calendar-heart",
+      "name": "Feast-day Celebrations",
+      "amharicName": "የበዓላት አከባበር",
+      "summary": "Vigils, processions and shared meals that mark the great feasts of the Lord, St. Mary and the saints.",
+      "description": "Each feast has its own character: an eve of prayer and song, a morning liturgy and often a procession with ceremonial umbrellas and crosses. The whole community shares in the joy of the feast, and guests are welcome to observe and participate with respect.",
+      "points": [
+        "Feast-day vigils and morning liturgy",
+        "Processions with sacred umbrellas and crosses",
+        "Festal meals shared with pilgrims",
+        "See the calendar for dates and details"
+      ]
+    },
+    {
+      "id": "fasting",
+      "icon": "moon",
+      "name": "Fasting & Preparation",
+      "amharicName": "የጾም ወቅት",
+      "summary": "The Church's fasts train the body and soul in prayer, self-control and mercy.",
+      "description": "Fasting is one of the oldest disciplines of Orthodox life. The monastery keeps the weekly fasts of Wednesday and Friday and the great fasts of the liturgical year — especially Abiy Tsom, the Great Lent, and Filseta, the fast of the Assumption. Fasting is always joined to prayer, almsgiving and forgiveness.",
+      "points": [
+        "Weekly fasts on Wednesday and Friday",
+        "Abiy Tsom, the Great Lent before Fasika",
+        "Filseta, the fast before the Assumption of St. Mary",
+        "Ask the monastery about the discipline appropriate for you"
+      ]
+    },
+    {
+      "id": "teaching",
+      "icon": "book-open",
+      "name": "Catechesis & Teaching",
+      "amharicName": "ምህረትና ትምህርት",
+      "summary": "Instruction in the faith for seekers, new members and the whole community.",
+      "description": "The monastery is a school of the faith. Teaching sessions explain Scripture, the Creed, the sacraments and the traditions of the Church in a way that is accessible to every generation. Sessions are announced locally and on this website once they are confirmed.",
+      "points": [
+        "Scripture and the doctrine of the Church",
+        "Preparation for baptism and the sacraments",
+        "Questions and answers with the teaching community",
+        "Resources for families and young people"
+      ]
+    },
+    {
+      "id": "sacraments",
+      "icon": "droplets",
+      "name": "Sacramental Life",
+      "amharicName": "ምሥጢራተ ቤተ ክርስቲያን",
+      "summary": "Baptism, Confirmation, Confession, Marriage and the Anointing of the Sick.",
+      "description": "The seven sacraments of the Church are celebrated at the monastery for the faithful. Arrangements begin with a conversation with the priest, so please contact the monastery in advance for baptisms, marriages, confession and other pastoral needs.",
+      "points": [
+        "Baptism and Confirmation",
+        "Confession and spiritual counsel",
+        "Marriage and family blessings",
+        "Anointing of the sick and prayers for the departed"
+      ]
+    }
+  ],
+  "schedule": {
+    "eyebrow": "Service times",
+    "title": "Timetable",
+    "verified": false,
+    "unverifiedTitle": "Service times are being confirmed",
+    "unverifiedText": "The monastery has not yet published a confirmed timetable. Please contact the monastery before travelling so that we can share the current schedule and any changes for feast days.",
+    "verifiedNote": "Times are published with the approval of the monastery. Please arrive early and follow the guidance of the church attendants.",
+    "cta": "Contact the monastery",
+    "rows": [
+      { "service": "Morning prayer", "day": "Daily", "time": "Early morning" },
+      { "service": "Divine Liturgy", "day": "Sundays & feasts", "time": "Morning" },
+      { "service": "Evening prayer", "day": "Daily", "time": "Evening" }
+    ]
+  },
+  "guidance": {
+    "eyebrow": "Visitor guidance",
+    "title": "Preparing for worship",
+    "note": "This information is offered for general orientation and does not replace local guidance or the pastoral direction of the monastery.",
+    "items": [
+      {
+        "icon": "shirt",
+        "title": "Dress modestly",
+        "text": "Visitors are asked to wear modest, respectful clothing. Head coverings are customary for women, and scarves are usually available at the entrance."
+      },
+      {
+        "icon": "footprints",
+        "title": "Remove your shoes",
+        "text": "Shoes are removed before entering the church, following the custom of the Ethiopian Orthodox Church."
+      },
+      {
+        "icon": "volume-x",
+        "title": "Keep a quiet presence",
+        "text": "Silence your phone and avoid conversation during prayer and the liturgy. Move gently and do not pass in front of those who are praying."
+      },
+      {
+        "icon": "camera",
+        "title": "Ask before photographing",
+        "text": "Photography during services may be restricted. Please ask permission before taking pictures of clergy, worshippers or sacred objects."
+      },
+      {
+        "icon": "users",
+        "title": "Respect the seating",
+        "text": "In keeping with Orthodox custom, men and women are seated in separate sections. Ushers will gladly help visitors find a place."
+      },
+      {
+        "icon": "calendar",
+        "title": "On feast days and fasts",
+        "text": "Vigils and processions can make the church busy. Please confirm the programme in advance, arrive early and follow the guidance of the attendants."
+      }
+    ]
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "seo": {
+    "title": "About the Monastery",
+    "description": "Learn about St. Tsadkane Mariam Monastery — its overview, Ethiopian Orthodox heritage, spiritual and cultural significance, mission and vision."
+  },
+  "hero": {
+    "eyebrow": "About the Monastery",
+    "title": "Faith rooted in an apostolic heritage",
+    "subtitle": "St. Tsadkane Mariam Monastery is a community of prayer and welcome within the Ethiopian Orthodox Tewahedo Church, guarding a tradition that reaches back to the earliest centuries of Ethiopian Christianity."
+  },
+  "overview": {
+    "eyebrow": "Overview",
+    "title": "A living monastery in the Ethiopian Orthodox tradition",
+    "paragraphs": [
+      "St. Tsadkane Mariam Monastery belongs to the ancient monastic family of the Ethiopian Orthodox Tewahedo Church. Like the great monasteries of Ethiopia, it exists for one enduring purpose: to offer ceaseless prayer to God, to keep the teaching of the Church, and to serve those who come seeking spiritual counsel, rest and healing.",
+      "The daily life of the monastery follows the rhythm of the liturgical hours, fasting and feasting, the veneration of the Mother of God and the saints, and the celebration of the Holy Liturgy. Its doors are open to pilgrims and to every visitor who approaches with respect."
+    ],
+    "image": "/images/about-monastery.svg",
+    "imageAlt": "Illustration of the monastery church beside an ancient manuscript and a processional cross",
+    "imageCaption": "A community shaped by prayer, study and service.",
+    "note": "The detailed foundation history of St. Tsadkane Mariam Monastery is being documented with the monastery. This page will be updated as approved records become available."
+  },
+  "history": {
+    "eyebrow": "Heritage & history",
+    "title": "A tradition older than memory",
+    "text": "The monastery stands within a continuous tradition of Ethiopian Orthodox monasticism. The milestones below trace that wider heritage; monastery-specific records will be added once they are approved for publication.",
+    "timeline": [
+      {
+        "period": "4th century",
+        "title": "Christianity in the Kingdom of Axum",
+        "text": "King Ezana embraces Christianity and the Church in Ethiopia is organised under its first bishop, Abune Selama (Frumentius)."
+      },
+      {
+        "period": "5th – 6th century",
+        "title": "The Nine Saints & the rise of monasticism",
+        "text": "Monks from the Eastern Mediterranean settle in Ethiopia, founding monasteries, translating Scripture and establishing a deep monastic culture."
+      },
+      {
+        "period": "12th – 13th century",
+        "title": "The Zagwe age and monastic renewal",
+        "text": "The rock-hewn churches of Lalibela and a renewed flowering of monastic life leave a lasting mark on Ethiopian worship and art."
+      },
+      {
+        "period": "14th – 16th century",
+        "title": "Golden age of sacred literature",
+        "text": "Geez literature, hymnody and monastic schools flourish, while reform movements renew the Church's discipline and teaching."
+      },
+      {
+        "period": "17th – 20th century",
+        "title": "Guardians of manuscript and memory",
+        "text": "Monasteries preserve manuscripts, painting, chant and liturgy through difficult centuries, handing them on to the present generation."
+      },
+      {
+        "period": "Today",
+        "title": "A living witness",
+        "text": "Monasteries continue as centres of prayer, education, pilgrimage and care for those in need across Ethiopia and beyond."
+      }
+    ]
+  },
+  "significance": {
+    "eyebrow": "Spiritual & cultural significance",
+    "title": "More than a monument",
+    "text": "A monastery is not a museum of the past but a living sign of the Kingdom of God at work in the present.",
+    "items": [
+      {
+        "icon": "church",
+        "title": "House of prayer",
+        "text": "The daily cycle of liturgical prayer, the Eucharist and the feasts gives the community its shape and offers the world a place of intercession."
+      },
+      {
+        "icon": "book-open",
+        "title": "School of wisdom",
+        "text": "Monasteries are guardians of Scripture, tradition and sacred literature, passing on the faith through teaching, chant and example."
+      },
+      {
+        "icon": "heart-handshake",
+        "title": "Place of sanctuary",
+        "text": "The monastery offers rest, counsel and mercy to pilgrims and neighbours who come carrying burdens and hope."
+      },
+      {
+        "icon": "palette",
+        "title": "Keeper of heritage",
+        "text": "Liturgy, hymnody, iconography and craft are preserved and renewed in the living worship of the Church."
+      }
+    ]
+  },
+  "mission": {
+    "eyebrow": "Mission & vision",
+    "missionTitle": "Our Mission",
+    "missionText": "To glorify God through faithful Orthodox worship, to preserve and transmit the teaching of the Ethiopian Orthodox Tewahedo Church, and to offer hospitality, counsel and care to every pilgrim and visitor.",
+    "visionTitle": "Our Vision",
+    "visionText": "To be a beacon of prayer, learning and compassion — a monastery where the ancient faith of the Church illuminates modern life and welcomes every generation.",
+    "note": "Mission and vision statements are presented as drafts for confirmation by the monastery.",
+    "values": [
+      { "title": "Prayer", "text": "Everything begins and ends in worship of the Holy Trinity." },
+      { "title": "Fidelity", "text": "We keep the faith and order handed down to us." },
+      { "title": "Hospitality", "text": "Every guest is received as a gift from God." },
+      { "title": "Stewardship", "text": "We care for the place, heritage and people entrusted to us." }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Life at the monastery",
+    "title": "Signs of a living tradition",
+    "text": "A glimpse of the church, the sacred arts and the rhythm of worship at the monastery.",
+    "images": [
+      {
+        "src": "/images/gallery/heritage-1.svg",
+        "alt": "Illustration of an illuminated Geez manuscript beside an ornate cross",
+        "caption": "Sacred manuscripts preserved and studied in the monastery.",
+        "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+      },
+      {
+        "src": "/images/gallery/liturgy-1.svg",
+        "alt": "Illustration of candlelight and arches inside the monastery church",
+        "caption": "The church interior, where daily prayer is offered.",
+        "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+      },
+      {
+        "src": "/images/gallery/grounds-1.svg",
+        "alt": "Illustration of the monastery church on a hill surrounded by olive trees",
+        "caption": "The monastery grounds at golden hour.",
+        "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+      },
+      {
+        "src": "/images/gallery/feasts-1.svg",
+        "alt": "Illustration of a feast-day procession with ceremonial umbrellas and crosses",
+        "caption": "A feast-day procession with ceremonial umbrellas and crosses.",
+        "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+      }
+    ]
+  }
+}

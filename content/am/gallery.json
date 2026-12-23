@@ -1,0 +1,183 @@
+{
+  "seo": {
+    "title": "የፎቶና ቪዲዮ ማህደር",
+    "description": "ከጻድቃነ ማርያም ገዳም የፎቶ ማህደሮችና የተመረጡ ቪዲዮዎች — ግቢው፣ ቅዱስ ቁርባን፣ የበዓላት አከባበርና ቅዱስ ቅርስ።"
+  },
+  "hero": {
+    "eyebrow": "ማህደር",
+    "title": "የጸጋ ጊዜያት",
+    "subtitle": "የአምልኮ፣ የቅርስና የገዳሙ ግቢ ምስሎች — ይህንን ስፍራ በሚቀርጸው የጸሎት ሕይወት ላይ ጸጥ ያለ እይታ።"
+  },
+  "labels": {
+    "allAlbums": "ሁሉም ማህደሮች",
+    "album": "ማህደር",
+    "images": "ምስሎች",
+    "lightboxHint": "ለማየት የቀስት ቁልፎችን ይጠቀሙ፣ ለመዝጋት Esc ን ይጫኑ",
+    "photoCredit": "ምንጭ",
+    "video": "ቪዲዮ",
+    "selectedVideos": "የተመረጡ ቪዲዮዎች",
+    "albumsCount": "ማህደሮች"
+  },
+  "albums": [
+    {
+      "slug": "monastery-grounds",
+      "title": "ገዳሙና ግቢው",
+      "date": "2026",
+      "description": "ቤተ ክርስቲያኑ፣ ግቢውና ሐጃጆችን ወደ ገዳሙ በር የሚያደርሱት መንገዶች።",
+      "cover": "/images/gallery/grounds-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/grounds-1.svg",
+          "alt": "በወርቃማ ሰዓት ኮረብታ ላይ የቆመው የገዳሙ ቤተ ክርስቲያን ሥዕላዊ መግለጫ",
+          "caption": "በወርቃማ ሰዓት ኮረብታ ላይ የምትገኘው የገዳሙ ቤተ ክርስቲያን።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/grounds-2.svg",
+          "alt": "በጠዋት ብርሃን የገዳሙ ግቢና የደወል ማማ ሥዕላዊ መግለጫ",
+          "caption": "በጠዋት ብርሃን ግቢውና የደወል ማማው።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/grounds-3.svg",
+          "alt": "በኮረብታዎች መካከል ወደ ገዳሙ በር የሚያደርስ የተጣመመ መንገድ ሥዕላዊ መግለጫ",
+          "caption": "በኮረብታዎች መካከል ወደ ገዳሙ በር የሚያደርሰው መንገድ።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/grounds-4.svg",
+          "alt": "ከከዋክብት ሰማይ ሥር ያለው የገዳሙ ሥዕላዊ መግለጫ",
+          "caption": "በሌሊት ከከዋክብት ሥር የምትታየው ገዳም።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        }
+      ]
+    },
+    {
+      "slug": "divine-liturgy",
+      "title": "ቅዱስ ቁርባንና ጸሎት",
+      "date": "2026",
+      "description": "ሻማዎች፣ ቅስቶችና ጸጥታ፦ ቤተ ክርስቲያን ዕለታዊ አምልኮዋን የምታቀርብበት መቅደስ።",
+      "cover": "/images/gallery/liturgy-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/liturgy-1.svg",
+          "alt": "በቤተ ክርስቲያን ውስጥ በድንጋይ ቅስቶች ሥር የሚያበሩ ሻማዎች ሥዕላዊ መግለጫ",
+          "caption": "በቤተ ክርስቲያን ውስጥ ሻማዎችና ቅስቶች።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/liturgy-2.svg",
+          "alt": "ለቅዱስ ቁርባን የተዘጋጀው መቅደስና መሠዊያ ሥዕላዊ መግለጫ",
+          "caption": "ለቅዱስ ቁርባን የተዘጋጀው መቅደስ።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/liturgy-3.svg",
+          "alt": "በጸሎት ጊዜ ከቤተ ክርስቲያን መስኮት የሚገባ የጠዋት ብርሃን ሥዕላዊ መግለጫ",
+          "caption": "ብርሃን ቤተ ክርስቲያኑን ሲሞላ የጠዋት ጸሎት።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/liturgy-4.svg",
+          "alt": "በመሠዊያው ላይ የተቀመጡ መስቀልና ወንጌል ሥዕላዊ መግለጫ",
+          "caption": "በመሠዊያው ላይ ያሉት መስቀልና ወንጌል።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        }
+      ]
+    },
+    {
+      "slug": "feast-celebrations",
+      "title": "የበዓላት አከባበር",
+      "date": "2026",
+      "description": "ሰልፎች፣ ደመራዎችና የሻማ ብርሃን — የአምልኮ ዓመቱ ታላላቅ በዓላት።",
+      "cover": "/images/gallery/feasts-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/feasts-1.svg",
+          "alt": "በቅዱሳት ጃንጥላዎችና በመስቀሎች የሚደረግ የጥምቀት ሰልፍ ሥዕላዊ መግለጫ",
+          "caption": "በቅዱሳት ጃንጥላዎች የሚደረግ የጥምቀት ሰልፍ።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/feasts-2.svg",
+          "alt": "በመስቀል ምሽት የሚነደው የደመራ እሳት ሥዕላዊ መግለጫ",
+          "caption": "በመስቀል ምሽት የሚነደው ደመራ።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/feasts-3.svg",
+          "alt": "በፋሲካ ለትንሣኤ በጨለማ ውስጥ የተነደዱ ሻማዎች ሥዕላዊ መግለጫ",
+          "caption": "በፋሲካ ለትንሣኤ የተነደዱ ሻማዎች።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/feasts-4.svg",
+          "alt": "ለእመቤታችን በዓል በሻማ የተሰበሰቡ ሐጃጆች ሥዕላዊ መግለጫ",
+          "caption": "ለእመቤታችን በዓል የተሰበሰቡ ሐጃጆች።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        }
+      ]
+    },
+    {
+      "slug": "heritage-sacred-art",
+      "title": "ቅርስና ቅዱሳት ጥበባት",
+      "date": "2026",
+      "description": "የግዕዝ ብራናዎች፣ መስቀሎችና ከትውልድ ወደ ትውልድ የተላለፉ ቅዱሳት ጥበባት።",
+      "cover": "/images/gallery/heritage-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/heritage-1.svg",
+          "alt": "በአጌጥ ሥዕል የተዘጋጀ የግዕዝ ብራናና የተቀረጸ መስቀል ሥዕላዊ መግለጫ",
+          "caption": "በሥዕል የተከበረ የግዕዝ ብራናና የሰልፍ መስቀል።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/heritage-2.svg",
+          "alt": "በቀረጸ ሥራ የተሠራ የሰልፍ መስቀል ሥዕላዊ መግለጫ",
+          "caption": "በእጅ የተቀረጸ የሰልፍ መስቀል።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/heritage-3.svg",
+          "alt": "በኢትዮጵያ ጂኦሜትሪክ ንድፍ ያጌጠ የቅዱስ ሥዕል ክፈፍ ሥዕላዊ መግለጫ",
+          "caption": "በኢትዮጵያ ንድፍ ያጌጠ የቅዱስ ሥዕል ክፈፍ።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        },
+        {
+          "src": "/images/gallery/heritage-4.svg",
+          "alt": "በእንጨት ጠረጴዛ ላይ የተቀመጡ የጸሎት መጽሐፍና መቁጠሪያ ሥዕላዊ መግለጫ",
+          "caption": "የገዳሙ የጸሎት መጽሐፍና መቁጠሪያ።",
+          "credit": "ሥዕላዊ መግለጫ፦ የጻድቃነ ማርያም ገዳም ድረ-ገጽ"
+        }
+      ]
+    }
+  ],
+  "videos": {
+    "eyebrow": "የተመረጡ ቪዲዮዎች",
+    "title": "ገዳሙ በእንቅስቃሴ",
+    "text": "የተፈቀዱ ቪዲዮዎች በዩቲዩብ ቻናላችን ይታተማሉ። ቪዲዮው በድረ-ገጹ ላይ ካልተጫነ፣ ከታች ያለው አገናኝ በቀጥታ ይከፍተዋል።",
+    "items": [
+      {
+        "title": "በገዳሙ ግቢ ውስጥ ጉዞ",
+        "description": "በቤተ ክርስቲያኑ፣ በግቢውና በገዳሙ ዙሪያ ባሉ መንገዶች ጸጥ ያለ ጉዞ።",
+        "poster": "/images/gallery/grounds-2.svg",
+        "url": "https://www.youtube.com/",
+        "youtubeId": ""
+      },
+      {
+        "title": "በጥምቀት የውኃ ቡራኬ",
+        "description": "ከጥምቀት በዓልና ከውኃ ቡራኬ የተወሰዱ ትዕይንቶች።",
+        "poster": "/images/events/timkat.svg",
+        "url": "https://www.youtube.com/",
+        "youtubeId": ""
+      },
+      {
+        "title": "ለእመቤታችን በዓል ዝማሬዎች",
+        "description": "በገዳሙ ዝማሬ ቡድን የሚዘመሩ የተመረጡ የማርያም ዝማሬዎች።",
+        "poster": "/images/events/filseta.svg",
+        "url": "https://www.youtube.com/",
+        "youtubeId": ""
+      }
+    ]
+  }
+}

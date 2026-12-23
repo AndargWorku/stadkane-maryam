@@ -1,0 +1,183 @@
+{
+  "seo": {
+    "title": "Photo & Video Gallery",
+    "description": "Photo albums and selected videos from St. Tsadkane Mariam Monastery — the grounds, the Divine Liturgy, feast-day celebrations and sacred heritage."
+  },
+  "hero": {
+    "eyebrow": "Gallery",
+    "title": "Moments of grace",
+    "subtitle": "Albums of worship, heritage and the monastery grounds — a quiet look at the life of prayer that shapes this place."
+  },
+  "labels": {
+    "allAlbums": "All albums",
+    "album": "Album",
+    "images": "images",
+    "lightboxHint": "Use the arrow keys to browse and Esc to close",
+    "photoCredit": "Credit",
+    "video": "Video",
+    "selectedVideos": "Selected videos",
+    "albumsCount": "albums"
+  },
+  "albums": [
+    {
+      "slug": "monastery-grounds",
+      "title": "The Monastery & Its Grounds",
+      "date": "2026",
+      "description": "The church, the courtyard and the paths that lead pilgrims to the monastery gate.",
+      "cover": "/images/gallery/grounds-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/grounds-1.svg",
+          "alt": "Illustration of the monastery church standing on a hill at golden hour",
+          "caption": "The monastery church on the hill at golden hour.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/grounds-2.svg",
+          "alt": "Illustration of the monastery courtyard and bell tower in morning light",
+          "caption": "The courtyard and bell tower in the morning light.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/grounds-3.svg",
+          "alt": "Illustration of a winding path through the hills leading to the monastery gate",
+          "caption": "The path to the monastery gate through the hills.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/grounds-4.svg",
+          "alt": "Illustration of the monastery under a starry night sky",
+          "caption": "The monastery at night under the stars.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        }
+      ]
+    },
+    {
+      "slug": "divine-liturgy",
+      "title": "Divine Liturgy & Prayer",
+      "date": "2026",
+      "description": "Candles, arches and silence: the sanctuary where the Church offers its daily worship.",
+      "cover": "/images/gallery/liturgy-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/liturgy-1.svg",
+          "alt": "Illustration of glowing candles beneath stone arches inside the church",
+          "caption": "Candles and arches inside the church.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/liturgy-2.svg",
+          "alt": "Illustration of the sanctuary and altar prepared for the Divine Liturgy",
+          "caption": "The sanctuary prepared for the Divine Liturgy.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/liturgy-3.svg",
+          "alt": "Illustration of morning light falling through a church window during prayer",
+          "caption": "Morning prayer as light fills the church.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/liturgy-4.svg",
+          "alt": "Illustration of a cross and Gospel book resting on the altar",
+          "caption": "The cross and Gospel book on the altar.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        }
+      ]
+    },
+    {
+      "slug": "feast-celebrations",
+      "title": "Feast-Day Celebrations",
+      "date": "2026",
+      "description": "Processions, bonfires and candlelight — the great feasts of the liturgical year.",
+      "cover": "/images/gallery/feasts-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/feasts-1.svg",
+          "alt": "Illustration of a Timkat procession with ceremonial umbrellas and crosses",
+          "caption": "A Timkat procession with ceremonial umbrellas.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/feasts-2.svg",
+          "alt": "Illustration of the Demera bonfire on the eve of Meskel",
+          "caption": "The Demera bonfire on the eve of Meskel.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/feasts-3.svg",
+          "alt": "Illustration of candles lit in the dark for the Resurrection at Fasika",
+          "caption": "Candles lit for the Resurrection at Fasika.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/feasts-4.svg",
+          "alt": "Illustration of pilgrims gathered with candles for the feast of St. Mary",
+          "caption": "Pilgrims gathered for the feast of St. Mary.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        }
+      ]
+    },
+    {
+      "slug": "heritage-sacred-art",
+      "title": "Heritage & Sacred Art",
+      "date": "2026",
+      "description": "Manuscripts, crosses and the sacred arts handed down through generations of monks.",
+      "cover": "/images/gallery/heritage-1.svg",
+      "images": [
+        {
+          "src": "/images/gallery/heritage-1.svg",
+          "alt": "Illustration of an illuminated Geez manuscript beside an ornate processional cross",
+          "caption": "An illuminated Geez manuscript with a processional cross.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/heritage-2.svg",
+          "alt": "Illustration of a hand-carved processional cross with intricate latticework",
+          "caption": "A hand-carved processional cross.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/heritage-3.svg",
+          "alt": "Illustration of a traditional icon frame with geometric Ethiopian ornament",
+          "caption": "A traditional icon frame with geometric ornament.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        },
+        {
+          "src": "/images/gallery/heritage-4.svg",
+          "alt": "Illustration of a prayer book and prayer rope resting on a wooden table",
+          "caption": "The monastery's prayer book and prayer rope.",
+          "credit": "Illustration: St. Tsadkane Mariam Monastery website"
+        }
+      ]
+    }
+  ],
+  "videos": {
+    "eyebrow": "Selected videos",
+    "title": "The monastery in motion",
+    "text": "Approved videos are published through our YouTube channel. If an embed is unavailable, the link below opens the video directly.",
+    "items": [
+      {
+        "title": "A walk through the monastery grounds",
+        "description": "A quiet walk past the church, the courtyard and the paths around the monastery.",
+        "poster": "/images/gallery/grounds-2.svg",
+        "url": "https://www.youtube.com/",
+        "youtubeId": ""
+      },
+      {
+        "title": "The blessing of water at Timkat",
+        "description": "Scenes from the feast of Epiphany and the blessing of water.",
+        "poster": "/images/events/timkat.svg",
+        "url": "https://www.youtube.com/",
+        "youtubeId": ""
+      },
+      {
+        "title": "Hymns for the feast of St. Mary",
+        "description": "Selected Marian hymns chanted by the monastery's choir.",
+        "poster": "/images/events/filseta.svg",
+        "url": "https://www.youtube.com/",
+        "youtubeId": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "seo": {
+    "title": "Visit Us",
+    "description": "Plan a pilgrimage to St. Tsadkane Mariam Monastery — location, guidance for visitors, directions and what to expect during your visit."
+  },
+  "hero": {
+    "eyebrow": "Visit Us",
+    "title": "Come and see",
+    "subtitle": "A school of prayer and a refuge for the soul. Pilgrims, families and visitors are welcome at St. Tsadkane Mariam Monastery."
+  },
+  "intro": {
+    "title": "A place of pilgrimage and peace",
+    "paragraphs": [
+      "A monastery is a place set apart — a school of prayer, a refuge for the soul and a sign of the Kingdom. St. Tsadkane Mariam Monastery welcomes pilgrims who come to pray, to seek counsel, to give thanks or simply to spend time in the quiet presence of God.",
+      "Whether you are visiting for the first time or returning as an old friend, you will find the rhythm of the day shaped by the Divine Liturgy, the hours of prayer and the hospitality of the monks and the faithful who serve here.",
+      "Please note that the practical details on this page — exact address, opening hours and travel directions — are being confirmed by the monastery. Contact us before you travel and we will help you prepare for your visit."
+    ],
+    "image": "/images/visit-gate.svg",
+    "imageAlt": "Illustration of the monastery gate and arch with a path leading toward the church"
+  },
+  "info": {
+    "title": "Practical information",
+    "eyebrow": "Before you travel",
+    "cards": [
+      {
+        "icon": "map-pin",
+        "title": "Location",
+        "lines": ["St. Tsadkane Mariam Monastery", "Ethiopia"],
+        "note": "The exact address and GPS coordinates are being confirmed by the monastery."
+      },
+      {
+        "icon": "clock",
+        "title": "Prayer times",
+        "lines": ["Divine Liturgy in the early morning", "Daily hours of prayer"],
+        "note": "Exact timetables will be published once confirmed by the monastery."
+      },
+      {
+        "icon": "users",
+        "title": "Pilgrims & groups",
+        "lines": ["All are welcome — pilgrims, families and visitors"],
+        "note": "Please contact us before bringing a large group so that we can prepare for you."
+      },
+      {
+        "icon": "phone",
+        "title": "Contact before travelling",
+        "lines": ["Call or message the monastery"],
+        "note": "Use the contact details on the Contact page to confirm your visit."
+      }
+    ]
+  },
+  "directions": {
+    "eyebrow": "Getting here",
+    "title": "Directions",
+    "paragraphs": [
+      "The monastery is reached by road and is served by local public transport and taxis. Detailed travel directions, distances from the nearest town and a landmark description will be added once they are confirmed by the monastery.",
+      "If you are travelling from abroad or from another region, please contact us in advance and we will do our best to advise you on the journey."
+    ],
+    "note": "Travel times can vary; please allow extra time on feast days when roads around the monastery may be busy."
+  },
+  "guidance": {
+    "eyebrow": "Etiquette",
+    "title": "When you visit",
+    "items": [
+      {
+        "icon": "shirt",
+        "title": "Dress modestly",
+        "text": "Visitors are asked to wear modest clothing that covers the shoulders and knees. Many pilgrims wear a white netela or shawl, and a head covering is customary for women at prayer."
+      },
+      {
+        "icon": "footprints",
+        "title": "Remove your shoes",
+        "text": "Shoes are removed before entering the church building, as a sign of respect for the holy place."
+      },
+      {
+        "icon": "heart-handshake",
+        "title": "Keep a prayerful quiet",
+        "text": "The church and its grounds are places of prayer. Please keep conversation low and avoid flash photography during services."
+      },
+      {
+        "icon": "landmark",
+        "title": "Follow the attendants",
+        "text": "Sit and stand where the attendants guide you. In the Ethiopian Orthodox tradition men and women are usually seated in separate sections."
+      },
+      {
+        "icon": "camera",
+        "title": "Respect the sanctuary",
+        "text": "The Holy of Holies is reserved for the clergy. Visitors may approach the doors of the sanctuary but are asked not to enter it."
+      },
+      {
+        "icon": "droplets",
+        "title": "Keep phones silent",
+        "text": "Please silence mobile phones before entering the church. Recordings of services require the permission of the monastery."
+      }
+    ]
+  },
+  "map": {
+    "eyebrow": "Find us",
+    "title": "On the map",
+    "text": "Use the map to plan your journey. The precise location of the monastery will be pinned here once confirmed.",
+    "openLabel": "Open in Google Maps",
+    "fallbackText": "If the map does not load, use the button to open it in Google Maps.",
+    "mapUrl": "https://maps.google.com/?q=Ethiopia",
+    "embedUrl": "https://www.google.com/maps?q=Ethiopia&output=embed"
+  }
+}

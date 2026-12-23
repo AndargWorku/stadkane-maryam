@@ -1,0 +1,79 @@
+{
+  "seo": {
+    "title": "Contact",
+    "description": "Contact St. Tsadkane Mariam Monastery by phone, email or WhatsApp, follow the monastery on social media and find answers to common questions."
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "We would love to hear from you",
+    "subtitle": "Whether you are planning a pilgrimage, seeking prayer or simply have a question, the monastery is glad to hear from you."
+  },
+  "note": "The contact details shown on this page are placeholders. They will be replaced with the monastery's official phone, email, WhatsApp and social media details before the website is published.",
+  "channels": {
+    "title": "Get in touch",
+    "eyebrow": "Ways to reach us",
+    "phone": {
+      "icon": "phone",
+      "title": "Call us",
+      "text": "Call the monastery office for general enquiries, visits and pastoral matters.",
+      "action": "Call"
+    },
+    "email": {
+      "icon": "mail",
+      "title": "Email us",
+      "text": "Send us your questions about visits, prayer requests or the life of the monastery.",
+      "action": "Send email"
+    },
+    "whatsapp": {
+      "icon": "message-circle",
+      "title": "WhatsApp",
+      "text": "Message us on WhatsApp for quick questions, especially while travelling.",
+      "action": "Message on WhatsApp"
+    },
+    "location": {
+      "icon": "map-pin",
+      "title": "Visit the monastery",
+      "text": "Find practical information, guidance for visitors and the map for planning your journey.",
+      "action": "Plan your visit"
+    }
+  },
+  "social": {
+    "eyebrow": "Stay connected",
+    "title": "Follow the monastery",
+    "text": "Feast announcements, photographs and recorded teachings are shared through the monastery's social channels. An official YouTube channel is planned."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How do I arrange a visit to the monastery?",
+        "a": "Contact us by phone, WhatsApp or email before you travel. We will help you with the time of your visit, directions and anything you need to know, especially if you are coming with a group."
+      },
+      {
+        "q": "What are the Divine Liturgy times?",
+        "a": "The monastery prays daily, with the Divine Liturgy in the early morning. Exact times are being confirmed and will be published on the Services and Visit pages."
+      },
+      {
+        "q": "Can I attend during the great feasts?",
+        "a": "Yes. The feasts of Timkat, Fasika, Meskel and St. Mary are open to pilgrims. Because these days are busy, contact us beforehand and arrive early."
+      },
+      {
+        "q": "Is the website available in Amharic?",
+        "a": "Yes. Use the language button in the header to switch between English and Amharic."
+      },
+      {
+        "q": "Can I request a prayer or a memorial?",
+        "a": "For prayer requests, memorial services or other pastoral needs, please contact the monastery directly by phone or email."
+      },
+      {
+        "q": "How can I support the monastery?",
+        "a": "Please contact the monastery to ask about ways to support its worship, upkeep and charitable work. Details of any donation channels will be published here once approved."
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Your information",
+    "text": "This website does not collect personal information, run analytics or store messages. Calls, emails and messages are handled directly by the monastery, and social media links open in a new tab on the respective platform."
+  }
+}

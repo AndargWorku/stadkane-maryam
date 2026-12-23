@@ -1,0 +1,215 @@
+{
+  "seo": {
+    "title": "Events & Religious Calendar",
+    "description": "Feasts, fasts and celebrations at St. Tsadkane Mariam Monastery — Timkat, Abiy Tsom, Fasika, Filseta, Meskel, Hidar Tsion and Genna, with Ethiopian and Gregorian dates."
+  },
+  "hero": {
+    "eyebrow": "Events & Calendar",
+    "title": "The feasts of the Church",
+    "subtitle": "The monastery keeps the great feasts of the Lord, the Mother of God and the saints, together with the fasting seasons that prepare the Church for celebration."
+  },
+  "note": "Dates follow the Ethiopian Orthodox Tewahedo liturgical calendar and are shown with their Gregorian equivalents. Programme details are confirmed by the monastery before each celebration.",
+  "labels": {
+    "allCategories": "All celebrations",
+    "allMonths": "All months",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "highlights": "Highlights of the celebration",
+    "ethiopianDate": "Ethiopian calendar",
+    "gregorianDate": "Gregorian calendar",
+    "beforeYouCome": "Before you come",
+    "beforeYouComeText": "Please contact the monastery to confirm the programme and any changes to the timetable before travelling. Feast-day gatherings can be busy, so arrive early and follow the guidance of the attendants.",
+    "datesToConfirm": "Dates to be confirmed by the monastery",
+    "monthFilter": "Month"
+  },
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "categories": [
+    { "id": "feast", "name": "Major Feasts" },
+    { "id": "fast", "name": "Fasting Seasons" },
+    { "id": "st-mary", "name": "Feasts of St. Mary" }
+  ],
+  "events": [
+    {
+      "slug": "timkat-epiphany",
+      "title": "Timkat — Epiphany",
+      "category": "feast",
+      "featured": true,
+      "dateStart": "2027-01-19",
+      "dateEnd": null,
+      "month": 1,
+      "gregorianLabel": "19 January 2027",
+      "ethiopianLabel": "Tir 11, 2019 E.C.",
+      "location": "Monastery grounds",
+      "excerpt": "The great feast of the baptism of Christ in the River Jordan, celebrated with the blessing of water, processions and the Divine Liturgy.",
+      "description": [
+        "Timkat is one of the most beloved feasts of the Ethiopian Orthodox Church. It remembers the baptism of Jesus Christ by John in the River Jordan, when the heavens were opened and the Holy Spirit descended like a dove.",
+        "On the eve of the feast, the Tabot — the consecrated tablet representing the Ark of the Covenant — is carried in procession under ceremonial umbrellas, accompanied by chanting and the sounding of drums. On the morning of Timkat, water is blessed and the faithful are sprinkled with it in remembrance of the Lord's baptism.",
+        "The celebration is a public witness of faith: the streets and the monastery grounds fill with white-robed pilgrims, choirs and clergy, and the whole community shares in the joy of the feast."
+      ],
+      "highlights": [
+        "Procession with the Tabot and sacred umbrellas on the eve",
+        "Blessing of water on the morning of the feast",
+        "Festal Divine Liturgy",
+        "Shared festal meal with pilgrims"
+      ],
+      "image": "/images/events/timkat.svg",
+      "imageAlt": "Illustration of a Timkat procession with ceremonial umbrellas and crosses beside blessed water"
+    },
+    {
+      "slug": "abiy-tsom-great-lent",
+      "title": "Abiy Tsom — The Great Lent",
+      "category": "fast",
+      "featured": false,
+      "dateStart": "2027-03-15",
+      "dateEnd": "2027-05-01",
+      "month": 3,
+      "gregorianLabel": "15 March – 1 May 2027",
+      "ethiopianLabel": "Megabit 6 – Miazia 23, 2019 E.C.",
+      "location": "Monastery church",
+      "excerpt": "Fifty days of fasting, prayer and repentance that prepare the Church to celebrate the Resurrection of Christ.",
+      "description": [
+        "Abiy Tsom, the Great Lent, is the most solemn season of the Orthodox year. It begins on Monday, seven weeks before Fasika, and lasts forty days followed by Holy Week. The Church fasts from animal products, simplifies its meals and intensifies its prayer.",
+        "The monastery keeps the Lenten rhythm with the daily hours of prayer, the reading of the Psalter and the celebration of the Liturgy of the Presanctified Gifts where the order of the monastery provides for it. Many pilgrims come to spend time in silence and repentance during these weeks.",
+        "The fast is not a sad season but a season of hope. Every week brings the Church closer to the empty tomb, and the austerity of Lent makes the joy of Easter burn more brightly."
+      ],
+      "highlights": [
+        "Opening of the Great Fast on Monday of the first week",
+        "Daily prayer and reading of the Psalter",
+        "Weekly Liturgy and teaching",
+        "Preparation for Holy Week and Fasika"
+      ],
+      "image": "/images/events/lent.svg",
+      "imageAlt": "Illustration of a quiet church sanctuary at dusk during the Lenten fast"
+    },
+    {
+      "slug": "fasika-resurrection",
+      "title": "Fasika — The Resurrection",
+      "category": "feast",
+      "featured": true,
+      "dateStart": "2027-05-02",
+      "dateEnd": null,
+      "month": 5,
+      "gregorianLabel": "2 May 2027",
+      "ethiopianLabel": "Miazia 24, 2019 E.C.",
+      "location": "Monastery church and grounds",
+      "excerpt": "The feast of feasts — the Resurrection of Jesus Christ, celebrated with the midnight liturgy, candlelight and a joyful shared meal.",
+      "description": [
+        "Fasika is the greatest feast of the Christian year. It celebrates the victory of Christ over sin and death and the beginning of the new creation. In the Ethiopian Orthodox Tewahedo Church the date is calculated according to the Church's own paschal reckoning, which usually differs from the Western date.",
+        "The celebration begins with the services of Holy Week and reaches its climax in the night vigil. As the Resurrection is proclaimed, candles are lit from the holy fire and passed from hand to hand until the whole church is filled with light.",
+        "After the liturgy the fast is broken with a festal meal. Families, neighbours and pilgrims gather around the table in joy, and the greeting of the season — “Christ is risen!” — echoes through the grounds."
+      ],
+      "highlights": [
+        "Holy Week services leading to the Resurrection",
+        "Night vigil and lighting of candles",
+        "Festal Divine Liturgy",
+        "Breaking the fast with a shared meal"
+      ],
+      "image": "/images/events/fasika.svg",
+      "imageAlt": "Illustration of a night vigil with many lit candles and a radiant cross"
+    },
+    {
+      "slug": "filseta-assumption-of-st-mary",
+      "title": "Filseta — The Assumption of St. Mary",
+      "category": "st-mary",
+      "featured": false,
+      "dateStart": "2027-08-22",
+      "dateEnd": null,
+      "month": 8,
+      "gregorianLabel": "22 August 2027",
+      "ethiopianLabel": "Nehase 16, 2019 E.C.",
+      "location": "Monastery church",
+      "excerpt": "The feast of the Dormition and Assumption of the Mother of God, preceded by a sixteen-day fast of preparation.",
+      "description": [
+        "Filseta is the feast of the falling asleep (dormition) and assumption of the Virgin Mary. The Church keeps a sixteen-day fast from 7 August (Nehase 1) in preparation, during which the faithful gather daily for prayer and the reading of the Gospels.",
+        "On the feast day itself the monastery celebrates the Divine Liturgy with special hymns in honour of the Mother of God. The season is a time of particular devotion to St. Mary, who is loved and invoked throughout the Ethiopian Orthodox Church.",
+        "Pilgrims come to pray, to bring children and to seek the intercession of the Mother of God. The feast is a sign that the Lord who raised his Mother to glory will raise all who love him."
+      ],
+      "highlights": [
+        "Sixteen-day fast of Filseta leading to the feast",
+        "Daily prayers and Gospel readings",
+        "Festal Liturgy in honour of the Mother of God",
+        "Pilgrimage and prayer with the community"
+      ],
+      "image": "/images/events/filseta.svg",
+      "imageAlt": "Illustration of a radiant Marian cross with lilies and soft golden light"
+    },
+    {
+      "slug": "meskel-finding-of-the-true-cross",
+      "title": "Meskel — Finding of the True Cross",
+      "category": "feast",
+      "featured": false,
+      "dateStart": "2027-09-27",
+      "dateEnd": null,
+      "month": 9,
+      "gregorianLabel": "27 September 2027",
+      "ethiopianLabel": "Meskerem 17, 2020 E.C.",
+      "location": "Monastery grounds",
+      "excerpt": "The commemoration of the finding of the Cross of Christ by St. Helena, celebrated with the Demera bonfire and procession.",
+      "description": [
+        "Meskel commemorates the finding of the True Cross in Jerusalem by St. Helena, the mother of the emperor Constantine. In Ethiopia the feast has a colour and warmth all its own. On the eve, a great conical bonfire called the Demera is built of branches and decorated with yellow flowers.",
+        "The faithful gather in procession, carrying crosses and burning candles. The Demera is lit as a sign of the light of the Cross, and the direction in which it falls is traditionally noted with joy. The celebration continues with dancing, singing and a feast.",
+        "Meskel is also a national and family feast in Ethiopia — a day of reunion and hope. At the monastery it is a joyful witness to the Cross as the sign of victory and peace."
+      ],
+      "highlights": [
+        "Building and lighting of the Demera bonfire on the eve",
+        "Procession with crosses and candles",
+        "Festal Divine Liturgy",
+        "Traditional songs and festive food"
+      ],
+      "image": "/images/events/meskel.svg",
+      "imageAlt": "Illustration of a Demera bonfire with a glowing cross and yellow flowers at dusk"
+    },
+    {
+      "slug": "hidar-tsion-st-mary-of-zion",
+      "title": "Hidar Tsion — St. Mary of Zion",
+      "category": "st-mary",
+      "featured": false,
+      "dateStart": "2027-11-30",
+      "dateEnd": null,
+      "month": 11,
+      "gregorianLabel": "30 November 2027",
+      "ethiopianLabel": "Hidar 21, 2020 E.C.",
+      "location": "Monastery church",
+      "excerpt": "A great feast of St. Mary linked to the dedication of the Church of Zion in Jerusalem, kept with special honour in Ethiopia.",
+      "description": [
+        "Hidar Tsion, on 21 Hidar, is one of the most important feasts of St. Mary in the Ethiopian Orthodox Tewahedo Church. It commemorates the appearance of the Mother of God and her special care for the Church of Zion, and it recalls the deep bond between Ethiopia and the holy city of Jerusalem.",
+        "The feast is marked by a night vigil, abundant hymnody in honour of St. Mary and a joyful Liturgy. In many places the faithful gather in large numbers, carrying candles and singing the Marian praises of the Church.",
+        "At the monastery, Hidar Tsion is a day of pilgrimage and prayer. It is a fitting moment to entrust every family and every pilgrim to the protection of the Mother of God."
+      ],
+      "highlights": [
+        "Night vigil of prayer and hymnody",
+        "Festal Liturgy in honour of St. Mary",
+        "Procession with candles and sacred umbrellas",
+        "Shared meal with pilgrims"
+      ],
+      "image": "/images/events/hidar.svg",
+      "imageAlt": "Illustration of a Marian cross under silver and gold rays with candles in the foreground"
+    },
+    {
+      "slug": "genna-nativity",
+      "title": "Genna — The Nativity of Christ",
+      "category": "feast",
+      "featured": false,
+      "dateStart": "2028-01-07",
+      "dateEnd": null,
+      "month": 1,
+      "gregorianLabel": "7 January 2028",
+      "ethiopianLabel": "Tahsas 29, 2020 E.C.",
+      "location": "Monastery church",
+      "excerpt": "The birth of Jesus Christ in Bethlehem, celebrated with the Christmas Liturgy, joyful hymns and the traditional Genna game.",
+      "description": [
+        "Genna, or Ledeta, is the feast of the Nativity of our Lord and Saviour Jesus Christ. The Ethiopian Orthodox Church celebrates the Nativity on 29 Tahsas, which falls on 7 January in the Gregorian calendar.",
+        "On the eve of the feast the faithful keep a vigil of psalmody and liturgy, often standing through the night. At dawn the mystery of the Incarnation is proclaimed: God became man so that man might become God by grace.",
+        "Genna is a family feast as well as a church feast. After the Liturgy, families share a festive meal and young people play the traditional game also called Genna, which is associated with the joy of the shepherds who ran to worship the newborn King."
+      ],
+      "highlights": [
+        "Eve-of-feast vigil and Psalms",
+        "Midnight Nativity Liturgy",
+        "Festal meal with family and pilgrims",
+        "Traditional Genna game for young and old"
+      ],
+      "image": "/images/events/genna.svg",
+      "imageAlt": "Illustration of the Nativity star shining over the monastery church at night"
+    }
+  ]
+}
