@@ -229,6 +229,10 @@ declare global {
   // @ts-ignore
   import('../../app/composables/useSearch')
   // @ts-ignore
+  export type { SocialLink, SiteInfo } from '../../app/composables/useSite'
+  // @ts-ignore
+  import('../../app/composables/useSite')
+  // @ts-ignore
   export type { ThemeMode } from '../../app/composables/useTheme'
   // @ts-ignore
   import('../../app/composables/useTheme')

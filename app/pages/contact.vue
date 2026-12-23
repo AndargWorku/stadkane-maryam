@@ -10,6 +10,26 @@ usePageSeo({
   description: () => c.value.seo.description,
 })
 
+const copied = ref(false)
+let copyTimer: ReturnType<typeof setTimeout> | undefined
+
+async function copyAccount() {
+  try {
+    await navigator.clipboard.writeText(String(c.value.support.accountNumber))
+    copied.value = true
+    if (copyTimer) clearTimeout(copyTimer)
+    copyTimer = setTimeout(() => {
+      copied.value = false
+    }, 2000)
+  } catch {
+    copied.value = false
+  }
+}
+
+onBeforeUnmount(() => {
+  if (copyTimer) clearTimeout(copyTimer)
+})
+
 const channels = computed<AnyContent[]>(() => [
   {
     ...c.value.channels.phone,
@@ -114,7 +134,50 @@ const channels = computed<AnyContent[]>(() => [
       </div>
     </section>
 
-    <section class="section border-y border-line bg-surface-2">
+    <section class="section pt-0">
+      <div class="container-page">
+        <div class="burgundy-surface relative overflow-hidden rounded-[2rem] p-7 sm:p-10">
+          <MonasteryEmblem class="pointer-events-none absolute -right-10 -top-10 w-56 opacity-10" />
+          <div class="relative grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-12">
+            <div>
+              <p class="eyebrow text-gold-300">{{ c.support.eyebrow }}</p>
+              <h2 class="mt-3 font-display text-3xl font-semibold text-cream-50 sm:text-4xl">
+                {{ c.support.title }}
+              </h2>
+              <p class="mt-4 text-sm leading-relaxed text-cream-100/80 sm:text-base">
+                {{ c.support.text }}
+              </p>
+              <p class="mt-5 flex items-start gap-2.5 text-xs leading-relaxed text-cream-100/65">
+                <Icon name="info" :size="16" class="mt-0.5 shrink-0 text-gold-300" />
+                <span>{{ c.support.note }}</span>
+              </p>
+            </div>
+            <div class="rounded-3xl border border-gold-400/30 bg-burgundy-950/45 p-6 sm:p-7">
+              <p class="text-[0.65rem] font-bold uppercase tracking-[0.16em] text-gold-300">
+                {{ c.support.bankLabel }}
+              </p>
+              <p class="mt-1.5 font-display text-2xl font-semibold leading-snug text-cream-50">
+                {{ c.support.bankName }}
+              </p>
+              <p class="mt-6 text-[0.65rem] font-bold uppercase tracking-[0.16em] text-gold-300">
+                {{ c.support.accountLabel }}
+              </p>
+              <div class="mt-2 flex flex-wrap items-center justify-between gap-4">
+                <p class="font-mono text-2xl font-bold tracking-[0.06em] text-cream-50 sm:text-[1.7rem]">
+                  {{ c.support.accountNumber }}
+                </p>
+                <button type="button" class="btn btn-gold px-5 py-2.5 text-sm" @click="copyAccount">
+                  <Icon :name="copied ? 'check' : 'copy'" :size="16" />
+                  {{ copied ? c.support.copied : c.support.copy }}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section v-if="site.socials.length" class="section border-y border-line bg-surface-2">
       <div class="container-page grid items-center gap-8 lg:grid-cols-[1fr_auto] lg:gap-12">
         <SectionHeading :eyebrow="c.social.eyebrow" :title="c.social.title" :text="c.social.text" />
         <div class="flex flex-wrap gap-3">

@@ -1,59 +1,64 @@
 {
   "seo": {
     "title": "About the Monastery",
-    "description": "Learn about St. Tsadkane Mariam Monastery — its overview, Ethiopian Orthodox heritage, spiritual and cultural significance, mission and vision."
+    "description": "Learn about Debre Mitmaq Tsadkane Mariam Monastery — its foundation under Emperor Zara Yaqob, its history, its location near Sela Dingay, its annual feasts and its place in the Ethiopian Orthodox Tewahedo Church."
   },
   "hero": {
     "eyebrow": "About the Monastery",
     "title": "Faith rooted in an apostolic heritage",
-    "subtitle": "St. Tsadkane Mariam Monastery is a community of prayer and welcome within the Ethiopian Orthodox Tewahedo Church, guarding a tradition that reaches back to the earliest centuries of Ethiopian Christianity."
+    "subtitle": "Debre Mitmaq Tsadkane Mariam Monastery is a house of prayer, pilgrimage and healing near Sela Dingay, founded in the reign of Emperor Zara Yaqob within the Ethiopian Orthodox Tewahedo Church."
   },
   "overview": {
     "eyebrow": "Overview",
     "title": "A living monastery in the Ethiopian Orthodox tradition",
     "paragraphs": [
-      "St. Tsadkane Mariam Monastery belongs to the ancient monastic family of the Ethiopian Orthodox Tewahedo Church. Like the great monasteries of Ethiopia, it exists for one enduring purpose: to offer ceaseless prayer to God, to keep the teaching of the Church, and to serve those who come seeking spiritual counsel, rest and healing.",
-      "The daily life of the monastery follows the rhythm of the liturgical hours, fasting and feasting, the veneration of the Mother of God and the saints, and the celebration of the Holy Liturgy. Its doors are open to pilgrims and to every visitor who approaches with respect."
+      "Debre Mitmaq Tsadkane Mariam Monastery is a monastery of the Ethiopian Orthodox Tewahedo Church founded in the reign of Emperor Zara Yaqob. It lies about a ten-minute walk east of the district town of Sela Dingay.",
+      "Through its long history the monastery has passed through many trials, while its tabot and sacred heritage were preserved and handed down across the centuries. Today the Holy Liturgy (Qeddase), the canonical hours of prayer, fasting and feasts are still celebrated here according to the order of the Ethiopian Orthodox Tewahedo Church, and hundreds of thousands of pilgrims come to the monastery each year."
     ],
     "image": "/images/about-monastery.svg",
     "imageAlt": "Illustration of the monastery church beside an ancient manuscript and a processional cross",
     "imageCaption": "A community shaped by prayer, study and service.",
-    "note": "The detailed foundation history of St. Tsadkane Mariam Monastery is being documented with the monastery. This page will be updated as approved records become available."
+    "note": "The history presented on this page is based on sources preserved at the monastery."
   },
   "history": {
-    "eyebrow": "Heritage & history",
-    "title": "A tradition older than memory",
-    "text": "The monastery stands within a continuous tradition of Ethiopian Orthodox monasticism. The milestones below trace that wider heritage; monastery-specific records will be added once they are approved for publication.",
+    "eyebrow": "History",
+    "title": "A monastery founded in the reign of Emperor Zara Yaqob",
+    "text": "The history of Debre Mitmaq Tsadkane Mariam Monastery reaches back to the reign of Emperor Zara Yaqob and is recorded in the monastery’s own sources. The periods below trace its foundation, the trials and preservation of its tabot, and its present-day role as a centre of pilgrimage and healing.",
     "timeline": [
       {
-        "period": "4th century",
-        "title": "Christianity in the Kingdom of Axum",
-        "text": "King Ezana embraces Christianity and the Church in Ethiopia is organised under its first bishop, Abune Selama (Frumentius)."
+        "period": "15th century",
+        "title": "Founded under Emperor Zara Yaqob",
+        "text": "The monastery was founded through Emperor Zara Yaqob and belongs to the Ethiopian Orthodox Tewahedo Church. It is situated about a ten-minute walk east of the district town of Sela Dingay."
       },
       {
-        "period": "5th – 6th century",
-        "title": "The Nine Saints & the rise of monasticism",
-        "text": "Monks from the Eastern Mediterranean settle in Ethiopia, founding monasteries, translating Scripture and establishing a deep monastic culture."
+        "period": "Persecution in Egypt",
+        "title": "The tabot of Debre Mitmaq is carried to Ethiopia",
+        "text": "In the reign of Emperor Zara Yaqob, the Turks invaded Egypt, killed Christians and burned the churches there. One of the churches destroyed was Debre Mitmaq. Before the invasion and burning, the priests had taken out its tabot and hidden it. Monks named Abba Mikael and Abba Gabriel, together with many followers, brought it by way of Sudan to our country and presented it to Emperor Zara Yaqob."
       },
       {
-        "period": "12th – 13th century",
-        "title": "The Zagwe age and monastic renewal",
-        "text": "The rock-hewn churches of Lalibela and a renewed flowering of monastic life leave a lasting mark on Ethiopian worship and art."
+        "period": "The journey of the tabot",
+        "title": "From Jibat to Debre Mitmaq",
+        "text": "The Emperor received the tabot and had it placed in turn at Jibat, at Entoto, on Bereh Mountain, at Debre Birhan and in other places. Later, following the revelation he received, he built a church at the place now called Debre Mitmaq and named it Debre Mitmaq so that its name would remain a memorial of its Egyptian origin."
       },
       {
-        "period": "14th – 16th century",
-        "title": "Golden age of sacred literature",
-        "text": "Geez literature, hymnody and monastic schools flourish, while reform movements renew the Church's discipline and teaching."
+        "period": "The invasion of Gragn Mohammed",
+        "title": "The treasures hidden in the Tsadkane Mariam cave",
+        "text": "Many years later, when Gragn Mohammed burned the churches and monasteries of Ethiopia, this church was among those destroyed. Yet before the invasion, Emperor Zara Yaqob, according to the revelation he had received, had the church’s heritage and property hidden in the cave now known as Tsadkane Mariam Makané Kidusan Monastery."
       },
       {
-        "period": "17th – 20th century",
-        "title": "Guardians of manuscript and memory",
-        "text": "Monasteries preserve manuscripts, painting, chant and liturgy through difficult centuries, handing them on to the present generation."
+        "period": "After Gragn",
+        "title": "Rebuilt, then fallen into ruin",
+        "text": "Another church was built on the site of the burned church and served the community for years, but it eventually fell into ruin through age. Emperor Haile Selassie I then sent an Italian engineer, who rebuilt the church in 1948 E.C. (1955/56 G.C.)."
       },
       {
         "period": "Today",
-        "title": "A living witness",
-        "text": "Monasteries continue as centres of prayer, education, pilgrimage and care for those in need across Ethiopia and beyond."
+        "title": "A new church under construction",
+        "text": "Because the present church has aged, a construction plan has been prepared for another church, and building work is now under way."
+      },
+      {
+        "period": "Since the 1990s",
+        "title": "A centre of pilgrimage, healing and feasts",
+        "text": "Although this church and monastery have a long history, they became widely known from the 1990s onwards. A pilgrimage that began with fewer than 30 people now draws an estimated 150,000 to more than 600,000 people to the monastery each year. Many report being healed of various illnesses at this holy place, which has made the site greatly revered. The annual feasts of Tsadkane Mariam Makané Kidusan are Meskerem 21, Hidar 21, Tir 21, Ginbot 21 and Nehase 16. The largest crowds come for the feasts celebrated in Ginbot and Nehase."
       }
     ]
   },
@@ -65,7 +70,7 @@
       {
         "icon": "church",
         "title": "House of prayer",
-        "text": "The daily cycle of liturgical prayer, the Eucharist and the feasts gives the community its shape and offers the world a place of intercession."
+        "text": "The daily cycle of liturgical prayer, the Holy Liturgy (Qeddase), the veneration of Our Lady Mary and the saints, and the feasts give the community its shape and offer the world a place of intercession, just as they have in the Ethiopian Orthodox Tewahedo Church for centuries."
       },
       {
         "icon": "book-open",
@@ -92,10 +97,22 @@
     "visionText": "To be a beacon of prayer, learning and compassion — a monastery where the ancient faith of the Church illuminates modern life and welcomes every generation.",
     "note": "Mission and vision statements are presented as drafts for confirmation by the monastery.",
     "values": [
-      { "title": "Prayer", "text": "Everything begins and ends in worship of the Holy Trinity." },
-      { "title": "Fidelity", "text": "We keep the faith and order handed down to us." },
-      { "title": "Hospitality", "text": "Every guest is received as a gift from God." },
-      { "title": "Stewardship", "text": "We care for the place, heritage and people entrusted to us." }
+      {
+        "title": "Prayer",
+        "text": "Everything begins and ends in worship of the Holy Trinity."
+      },
+      {
+        "title": "Fidelity",
+        "text": "We keep the faith and order handed down to us."
+      },
+      {
+        "title": "Hospitality",
+        "text": "Every guest is received as a gift from God."
+      },
+      {
+        "title": "Stewardship",
+        "text": "We care for the place, heritage and people entrusted to us."
+      }
     ]
   },
   "gallery": {

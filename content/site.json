@@ -1,14 +1,15 @@
 {
-  "phone": "+251 000 000 000",
-  "phoneHref": "+251000000000",
-  "whatsapp": "251000000000",
-  "email": "info@tsadkanemariam.org",
-  "socials": [
-    { "id": "telegram", "name": "Telegram", "url": "https://t.me/" },
-    { "id": "facebook", "name": "Facebook", "url": "https://www.facebook.com/" },
-    { "id": "youtube", "name": "YouTube", "url": "https://www.youtube.com/" }
-  ],
-  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ethiopia",
-  "mapEmbedUrl": "https://www.google.com/maps?q=Ethiopia&z=5&output=embed",
-  "youtubeChannelUrl": "https://www.youtube.com/"
+  "phone": "+251 97 300 6568",
+  "phoneHref": "+251973006568",
+  "whatsapp": "251973006568",
+  "email": "debremitmaktasdqanemariam@gmail.com",
+  "socials": [],
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=9.9484583,39.639555",
+  "mapEmbedUrl": "https://www.google.com/maps?q=9.9484583,39.639555&z=15&hl=en&output=embed",
+  "youtubeChannelUrl": "https://www.youtube.com/",
+  "bank": {
+    "bankName": "Commercial Bank of Ethiopia",
+    "bankNameAm": "የኢትዮጵያ ንግድ ባንክ",
+    "accountNumber": "1000075736677"
+  }
 }

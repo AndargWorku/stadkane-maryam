@@ -13,7 +13,7 @@
     "paragraphs": [
       "A monastery is a place set apart — a school of prayer, a refuge for the soul and a sign of the Kingdom. St. Tsadkane Mariam Monastery welcomes pilgrims who come to pray, to seek counsel, to give thanks or simply to spend time in the quiet presence of God.",
       "Whether you are visiting for the first time or returning as an old friend, you will find the rhythm of the day shaped by the Divine Liturgy, the hours of prayer and the hospitality of the monks and the faithful who serve here.",
-      "Please note that the practical details on this page — exact address, opening hours and travel directions — are being confirmed by the monastery. Contact us before you travel and we will help you prepare for your visit."
+      "The monastery is located at Sela Dingay in the North Shewa Zone of the Amhara Region, around 200 km northeast of Addis Ababa. For travel advice, group visits or anything you need to know before you come, please contact us before you travel."
     ],
     "image": "/images/visit-gate.svg",
     "imageAlt": "Illustration of the monastery gate and arch with a path leading toward the church"
@@ -25,26 +25,38 @@
       {
         "icon": "map-pin",
         "title": "Location",
-        "lines": ["St. Tsadkane Mariam Monastery", "Ethiopia"],
-        "note": "The exact address and GPS coordinates are being confirmed by the monastery."
+        "lines": [
+          "Debre Metmik Tsadkane Mariam Monastery",
+          "Sela Dingay, North Shewa Zone",
+          "Amhara Region, Ethiopia"
+        ],
+        "note": "Around 200 km northeast of Addis Ababa, near Debre Birhan; about a 10-minute walk east of Sela Dingay town."
       },
       {
         "icon": "clock",
         "title": "Prayer times",
-        "lines": ["Divine Liturgy in the early morning", "Daily hours of prayer"],
+        "lines": [
+          "Divine Liturgy in the early morning",
+          "Daily hours of prayer"
+        ],
         "note": "Exact timetables will be published once confirmed by the monastery."
       },
       {
         "icon": "users",
         "title": "Pilgrims & groups",
-        "lines": ["All are welcome — pilgrims, families and visitors"],
+        "lines": [
+          "All are welcome — pilgrims, families and visitors"
+        ],
         "note": "Please contact us before bringing a large group so that we can prepare for you."
       },
       {
         "icon": "phone",
         "title": "Contact before travelling",
-        "lines": ["Call or message the monastery"],
-        "note": "Use the contact details on the Contact page to confirm your visit."
+        "lines": [
+          "+251 97 300 6568",
+          "Call or message the monastery"
+        ],
+        "note": "You can also reach us by email or WhatsApp — see the Contact page."
       }
     ]
   },
@@ -52,8 +64,8 @@
     "eyebrow": "Getting here",
     "title": "Directions",
     "paragraphs": [
-      "The monastery is reached by road and is served by local public transport and taxis. Detailed travel directions, distances from the nearest town and a landmark description will be added once they are confirmed by the monastery.",
-      "If you are travelling from abroad or from another region, please contact us in advance and we will do our best to advise you on the journey."
+      "The monastery lies in the mountains of Sela Dingay, in the North Shewa Zone of the Amhara Region, around 200 km northeast of Addis Ababa, near Debre Birhan. The journey is made by road, and local public transport and taxis serve Sela Dingay.",
+      "If you are travelling from abroad, from Addis Ababa or from another region, please contact the monastery in advance on +251 97 300 6568 and we will do our best to advise you on the route, timing and anything you need for the journey."
     ],
     "note": "Travel times can vary; please allow extra time on feast days when roads around the monastery may be busy."
   },
@@ -96,10 +108,10 @@
   "map": {
     "eyebrow": "Find us",
     "title": "On the map",
-    "text": "Use the map to plan your journey. The precise location of the monastery will be pinned here once confirmed.",
+    "text": "The monastery is at Sela Dingay in the North Shewa Zone of the Amhara Region, around 200 km northeast of Addis Ababa. Use the map to plan your journey.",
     "openLabel": "Open in Google Maps",
     "fallbackText": "If the map does not load, use the button to open it in Google Maps.",
-    "mapUrl": "https://maps.google.com/?q=Ethiopia",
-    "embedUrl": "https://www.google.com/maps?q=Ethiopia&output=embed"
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=9.9484583,39.639555",
+    "embedUrl": "https://www.google.com/maps?q=9.9484583,39.639555&z=15&hl=en&output=embed"
   }
 }

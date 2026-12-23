@@ -8,7 +8,7 @@
     "title": "We would love to hear from you",
     "subtitle": "Whether you are planning a pilgrimage, seeking prayer or simply have a question, the monastery is glad to hear from you."
   },
-  "note": "The contact details shown on this page are placeholders. They will be replaced with the monastery's official phone, email, WhatsApp and social media details before the website is published.",
+  "note": "",
   "channels": {
     "title": "Get in touch",
     "eyebrow": "Ways to reach us",
@@ -40,7 +40,7 @@
   "social": {
     "eyebrow": "Stay connected",
     "title": "Follow the monastery",
-    "text": "Feast announcements, photographs and recorded teachings are shared through the monastery's social channels. An official YouTube channel is planned."
+    "text": "Official social media pages for the monastery will be linked here once they are confirmed. Until then, please reach us by phone, email or WhatsApp."
   },
   "faq": {
     "eyebrow": "Questions",
@@ -68,12 +68,24 @@
       },
       {
         "q": "How can I support the monastery?",
-        "a": "Please contact the monastery to ask about ways to support its worship, upkeep and charitable work. Details of any donation channels will be published here once approved."
+        "a": "You can support the monastery's worship, upkeep and charitable work by transferring your gift to its Commercial Bank of Ethiopia account, 1000075736677. For other ways to help, please call or message the monastery on +251 97 300 6568."
       }
     ]
   },
   "privacy": {
     "title": "Your information",
-    "text": "This website does not collect personal information, run analytics or store messages. Calls, emails and messages are handled directly by the monastery, and social media links open in a new tab on the respective platform."
+    "text": "This website does not collect personal information, run analytics or store messages. Calls, emails and messages are handled directly by the monastery. Bank transfers are made through your own bank and are not processed by this website."
+  },
+  "support": {
+    "eyebrow": "Support the monastery",
+    "title": "Gifts and bank transfer",
+    "text": "Offerings and donations help sustain the monastery's worship, upkeep and charitable work. You can transfer your gift directly to the monastery's bank account:",
+    "bankLabel": "Bank",
+    "accountLabel": "Account number",
+    "bankName": "Commercial Bank of Ethiopia",
+    "accountNumber": "1000075736677",
+    "copy": "Copy account number",
+    "copied": "Copied",
+    "note": "After transferring, please send the receipt to the monastery by phone or WhatsApp so that your gift can be acknowledged and remembered in prayer."
   }
 }

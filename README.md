@@ -86,8 +86,9 @@ Replace any of them with real photographs or approved media by keeping the same 
 
 This project was built without verified official records from the monastery. Please confirm and replace the following before publishing:
 
-- **Contact details** — phone (`+251 000 000 000`), WhatsApp, email (`info@tsadkanemariam.org`), social media URLs and map links in `content/site.json` are placeholders.
-- **About page history** — the timeline presents general Ethiopian Orthodox monastic heritage and the significance of St. Mary and monastic life; it is not a verified history of this specific monastery.
+- **Contact details** — phone/WhatsApp (`+251 97 300 6568`), email (`debremitmaktasdqanemariam@gmail.com`) and the Commercial Bank of Ethiopia account (`1000075736677`) are set in `content/site.json` and bilingual contact/visit content. Social media URLs are intentionally left empty until official pages are confirmed.
+- **Map location** — map links point to the monastery's coordinates near Sela Dingay (`9.9484583, 39.639555`), based on public sources; confirm the pin with the monastery before publishing. Travel times and programme details should still be confirmed locally.
+- **About page history** — the timeline and overview follow the history supplied by the monastery: foundation under Emperor Zara Yaqob, the tabot brought from Egypt via Sudan, the hiding of the treasures during Gragn Mohammed's invasion, rebuilding in 1948 E.C. (1955/56 G.C.), the new church under construction and the annual feasts (Meskerem 21, Hidar 21, Tir 21, Ginbot 21, Nehase 16). The Amharic text is the primary source; the English is a translation.
 - **Mission, vision and values** — drafted as starting points and marked as such on the page.
 - **Service schedule** — marked `verified: false` in `content/{en,am}/services.json`; until confirmed, the Services page shows a "schedule being confirmed" card instead of unverified times.
 - **Events** — feast dates follow the Ethiopian Orthodox Tewahedo liturgical calendar for 2027–2028 (2019–2020 E.C.) and should be confirmed by the monastery; programme details are marked as to be confirmed.

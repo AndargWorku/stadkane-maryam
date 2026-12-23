@@ -38,5 +38,5 @@ export { pageContent, useContent, PageKey, AnyContent } from '../app/composables
 export { useLocale, Locale } from '../app/composables/useLocale';
 export { usePageSeo } from '../app/composables/usePageSeo';
 export { useSearch, SearchItem } from '../app/composables/useSearch';
-export { useSite } from '../app/composables/useSite';
+export { useSite, SocialLink, SiteInfo } from '../app/composables/useSite';
 export { useTheme, ThemeMode } from '../app/composables/useTheme';

@@ -926,7 +926,7 @@ const _inlineRuntimeConfig = {
       }
     }
   },
-  "appSecret": "b527b006e49f1f04d9938c3f9fa2691e6d79785c04cad7d600ff7edabf472a85",
+  "appSecret": "bb3deb50a6832beb632892f0494a7c5b0a02b6749addca03206a6943356bfe91",
   "public": {
     "siteUrl": "https://www.tsadkanemariam.org"
   }
